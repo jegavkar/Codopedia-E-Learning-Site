@@ -1,0 +1,77 @@
+<html>
+	<head>
+		<title> Codopedia Python (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">First Program </p>
+			<div id="content_text">
+				<p>Here are some key points highlighting the importance of learning Python:</p>
+
+<span class="sub_point">1.Open Your Code Editor or IDE: </span> <br>
+<p>Open the code editor or integrated development environment (IDE) you've installed (e.g., Visual Studio Code, PyCharm, Jupyter Notebook, etc.).</p>
+<span class="sub_point">2.Create a New Python File:</span> <br>
+<p>Click on "File" > "New File" to create a new file. <br>
+	Save the file with a ".py" extension (e.g., "hello.py"). The ".py" extension indicates that this is a Python source code file.</p>
+<span class="sub_point">3.Write Your Python Code:</span> <br>
+<p>In your newly created Python file, type the following code:</p>
+<pre>print("Hello, World!")</pre>
+<span class="sub_point">4.Save Your Python File:</span> <br>
+<p>After typing the code, make sure to save the file.</p>
+<span class="sub_point">5.Run Your Python Program:</span> <br>
+<p>How you run your Python program may vary depending on your code editor or IDE. Here are a few common methods: <br>
+
+	In Visual Studio Code: <br><br>
+	
+	Right-click on the Python file in the file explorer. <br>
+	Select "Run Python File in Terminal." <br>
+	In PyCharm: <br>
+	
+	Right-click in the editor and select "Run 'hello'." <br>
+	In Jupyter Notebook: <br>
+	
+	Simply execute the cell containing your code.</p>
+<span class="sub_point">6.View the Output::</span> <br>
+<p>You should see the output of your program, which will be "Hello, World!" displayed on the screen.</p>
+
+</div>
+		<div class="circle-btn">
+			<a href="py3.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="py5.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

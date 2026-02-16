@@ -1,0 +1,118 @@
+<html>
+  <head>
+    <title>Codopedia Python (Introduction)</title>
+    <link rel="stylesheet" href="css\page.css" />
+    <link rel="stylesheet" href="css/font/fontawesome/css/all.min.css" />
+    <link rel="stylesheet" href="css/about.css" />
+    <style>
+        .mid{
+            height: 90vh;
+        }
+
+.membership-container {
+    font-size: 300%;
+    display: flex;
+    justify-content: space-around;
+    margin: 50px auto;
+}
+
+.membership-card {
+    width: 100%;
+    height: 500px;
+    margin-left: 5%;
+    margin-left: 5%;
+    padding: 20px;
+    color: black;
+    background-color: #fff;
+    border-radius: 16px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+
+.membership-card h2 {
+    color: #3498db;
+}
+
+.membership-card ul {
+    list-style: none;
+    padding: 0;
+}
+
+.membership-card ul li {
+    margin-bottom: 10px;
+}
+
+.membership-card button {
+    font-size: 100%;
+    background-color: #3498db;
+    color: #fff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.membership-card button:hover {
+    background-color: #2980b9;
+}
+
+
+    </style>
+  </head>
+  <body id="body">
+   
+	<div id="navbarContainer"></div>
+
+    <span class="mid">
+      <main>
+        <div class="point-wrap">
+            <center> <h2 class="about-point" style=";font-size:150px;">Membership Plans</center>
+          </div>
+          <div class="membership-container">
+            <div class="membership-card" id="basic-membership">
+                <h2>Basic Membership</h2>
+                <ul>
+                    <li>Access to a selection of beginner-level courses</li>
+                    <li>Weekly newsletter with coding tips</li>
+                    <li>Limited community forum access</li>
+                </ul>
+                <button>Join Basic Membership</button>
+            </div>
+    
+            <div class="membership-card" id="premium-membership">
+                <h2>Premium Membership</h2>
+                <ul>
+                    <li>Full access to all courses and tutorials</li>
+                    <li>Exclusive content and advanced courses</li>
+                    <li>Unlimited community forum access</li>
+                    <li>24/7 priority customer support</li>
+                </ul>
+                <button>Upgrade to Premium</button>
+            </div>
+        </div>
+       
+      </main>
+    </span>
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+  </body>
+</html>

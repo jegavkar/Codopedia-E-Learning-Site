@@ -1,0 +1,55 @@
+
+<html>
+	<head>
+		<title>Codopedia.com:  declaration</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+<div id="navbarContainer"></div>
+
+		<span class="mid">
+
+		<div id="sidebarContainer"></div>
+		<div class="content">
+			<p id="content_heading"> Declaration</p>
+			<div id="content_text">
+				<pre>type functionName( type [argname] [, type, ...] );</pre>
+<span class="sub_point">Example:</span> <br>
+<pre>// declare a function prototype for the add function, taking two integer 
+	// arguments and returning their sum
+	int add (int lhs, int rhs);</pre>
+	<p>In C and C++, functions must be declared before the are used. You can declare a function by providing its return value, name, and the types for its arguments. The names of the arguments are optional.</p>
+	<p>A function definition counts as a function declaration.</p>
+</div>
+		<div class="circle-btn">
+			<a href="c14.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="c16.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

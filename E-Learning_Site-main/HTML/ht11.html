@@ -1,0 +1,173 @@
+<html>
+	<head>
+		<title> Codopedia HTML (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">HTML Form Elements </p>
+			<div id="content_text"> <br>
+                <p>This chapter describes all the different HTML form elements. <br>
+
+                    
+                </p> 
+				
+
+<span class="sub_point">1. The HTML < form> Elements:</span> <br>
+<p>
+    The HTML < form> element can contain one or more of the following form elements: <br><br>
+    <pre>
+
+        < input> <br>
+        < label> <br>
+        < select>    <br>
+        < textarea><br>
+        < button><br>
+        < fieldset><br>
+        < legend><br>
+        < datalist><br>
+        < output><br>
+        < option><br>
+        < optgroup> <br> </pre>
+ 
+
+
+        
+
+
+</p>
+<span class="sub_point">2. The < input> Element: </span> <br>
+<p>One of the most used form elements is the < input> element. <br><br>
+
+    The < input> element can be displayed in several ways, depending on the type attribute. <br>
+    
+    Example<br><br>
+
+   <pre>< label for="fname">First name:< /label>
+    < input type="text" id="fname" name="fname"></pre><br>
+
+
+</p> 
+
+
+
+
+<span class="sub_point">3. The < label> Element:</span> 
+<p>The < label> element defines a label for several form elements.      
+
+    The < label> element is useful for screen-reader users, because the screen-reader will read out loud <br> the label when the user focus on the input element. <br>
+     <br>
+    The < label> element also help users who have difficulty clicking on very small regions (such as rad <br>io buttons or checkboxes) - because when the user clicks the text within the < label> element, it toggles the radio button/checkbox.
+     <br>
+    The for attribute of the < label> tag should be equal to the id attribute of the < input> element to bind them together. <br>
+
+
+    
+    
+    
+    
+    
+</p>
+<span class="sub_point">4. The < select> Element</span> <br>
+<p><br>The < select> element defines a drop-down list:
+
+    <br>
+    
+    Example <br><br>
+    
+
+    <pre>< label for="cars">Choose a car:< /label>
+        < select id="cars" name="cars">
+          < option value="volvo">Volvo< /option>
+          < option value="saab">Saab< /option>
+          < option value="fiat">Fiat< /option>
+          < option value="audi">Audi< /option>
+        < /select></pre> <br>
+
+        The < option> element defines an option that can be selected.     <br>
+
+            By default, the first item in the drop-down list is selected. <br>
+            
+            To define a pre-selected option, add the selected attribute to the option: <br>
+            
+            Example <br> <br>
+
+            <pre>< option value="fiat" selected>Fiat< /option></pre> <br>
+
+
+            Visible Values: <br><br>
+
+            Use the size attribute to specify the number of visible values: <br>
+
+Example <br><br>
+
+<pre>< label for="cars">Choose a car:< /label>
+    < select id="cars" name="cars" size="3">
+      < option value="volvo">Volvo< /option>
+      < option value="saab">Saab< /option>
+      < option value="fiat">Fiat< /option>
+      < option value="audi">Audi< /option>
+    < /select></pre>
+
+
+
+</p>
+
+        
+   
+        <span class="sub_point">5. The < textarea> Element:</span> <br>
+        <p>The < textarea> element defines a multi-line input field (a text area): <br>
+
+            Example <br><br>
+            
+           
+            
+            
+        <pre>< textarea name="message" rows="10" cols="30">
+            The cat was playing in the garden.
+            < /textarea></pre></p> <br>
+
+            The rows attribute specifies the visible number of lines in a text area. <br>
+ <br>
+The cols attribute specifies the visible width of a text area. <br>
+
+           
+</div>
+		<div class="circle-btn">
+			<a href="ht10.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="ht12.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

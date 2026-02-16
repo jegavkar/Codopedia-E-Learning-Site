@@ -1,0 +1,140 @@
+<html>
+	<head>
+		<title> Codopedia Python (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">Conditional Statements </p>
+			<div id="content_text">
+				<p>Conditional statements in Python are used to make decisions in your code based on whether certain conditions are met. Python provides several conditional constructs, including if, elif (short for "else if"), and else, to control the flow of your program. Here's an overview of how to use conditional statements in Python:</p>
+
+<span class="sub_point">1.if Statement:</span> <br>
+<p>The if statement is used to execute a block of code if a specified condition is true.
+	<pre>if condition:
+		# Code to execute if the condition is true
+	</pre>
+</p>
+<span class="sub_point">age = 18
+
+	if age >= 18:
+		print("You are an adult.")
+	</span> <br>
+<p>
+	<pre>age = 18
+
+		if age >= 18:
+			print("You are an adult.")
+		</pre>
+</p>
+<span class="sub_point">2. if and else Statements:</span> <br>
+<p>The if statement can be combined with an else statement to execute different code when a condition is true or false.
+<pre>if condition:
+    # Code to execute if the condition is true
+else:
+    # Code to execute if the condition is false
+</pre>
+</p>
+<span class="sub_point">Example:</span> <br>
+<p>
+	<pre>age = 15
+
+		if age >= 18:
+			print("You are an adult.")
+		else:
+			print("You are not yet an adult.")
+		</pre>
+</p>
+<span class="sub_point">3. if, elif, and else Statements:</span> <br>
+<p>The elif statement (short for "else if") allows you to check multiple conditions. You can have as many elif statements as needed.
+	<pre>if condition1:
+		# Code to execute if condition1 is true
+	elif condition2:
+		# Code to execute if condition1 is false and condition2 is true
+	else:
+		# Code to execute if neither condition1 nor condition2 is true
+	</pre>
+</p>
+<span class="sub_point">Example:</span> <br>
+<p>
+	<pre>grade = 75
+
+		if grade >= 90:
+			print("A")
+		elif grade >= 80:
+			print("B")
+		elif grade >= 70:
+			print("C")
+		else:
+			print("F")
+		</pre>
+</p>
+<span class="sub_point">4. Nested if Statements:</span> <br>
+<p> You can nest if statements within other if statements to handle more complex conditions.</p>
+<span class="sub_point">Example: </span> <br>
+<p>
+	<pre>x = 10
+		y = 5
+		
+		if x > 5:
+			if y > 2:
+				print("Both conditions are true.")
+			else:
+				print("The second condition is false.")
+		else:
+			print("The first condition is false.")
+		</pre>
+</p>
+<span class="sub_point">5. Logical Operators:</span> <br>
+<p>You can use logical operators such as and, or, and not to combine conditions in your if statements.</p>
+<span class="sub_point">Example:</span> <br>
+<p>
+	<pre>age = 25
+		income = 60000
+		
+		if age >= 18 and income > 50000:
+			print("You are eligible for a loan.")
+		</pre>
+		<p>Conditional statements are fundamental for making decisions and controlling the flow of your Python programs. They allow you to execute different code blocks based on various conditions, making your code more flexible and responsive.</p>
+</p>
+
+</div>
+		<div class="circle-btn">
+			<a href="py7.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="py9.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

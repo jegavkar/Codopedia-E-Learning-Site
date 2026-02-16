@@ -1,0 +1,112 @@
+
+<html>
+	<head>
+		<title>Codopedia.com:switch Condition</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+<div id="navbarContainer"></div>
+
+		<span class="mid">
+
+		<div id="sidebarContainer"></div>
+		<div class="content">
+			<p id="content_heading">C - switch Condition</p>
+			<div id="content_text"> 
+          <p>A switch statement allows a variable to be tested for equality against a list of values. Each value is called a case, and the variable being switched on is checked for each switch case.</p>
+
+<span class="sub_point">	Preprocessor Commands:</span> <br>
+<p>The syntax for a switch statement in C programming language is as follows −
+</p>
+<pre>switch(expression) {
+
+  case constant-expression  :
+     statement(s);
+     break; /* optional */
+ 
+  case constant-expression  :
+     statement(s);
+     break; /* optional */
+ 
+  /* you can have any number of case statements */
+  default : /* Optional */
+  statement(s);
+}</pre>
+<pre>The following rules apply to a switch statement −</pre>
+<ul>
+  <li>The expression used in a switch statement must have an integral or enumerated type, or be of a class type in which the class has a single conversion function to an integral or enumerated type.</li>
+  <li>The constant-expression for a case must be the same data type as the variable in the switch, and it must be a constant or a literal.</li>
+  <li>You can have any number of case statements within a switch. Each case is followed by the value to be compared to and a colon.</li>
+  <li>When a break statement is reached, the switch terminates, and the flow of control jumps to the next line following the switch statement.</li>
+  <li>When the variable being switched on is equal to a case, the statements following that case will execute until a break statement is reached.</li>
+  <li>Not every case needs to contain a break. If no break appears, the flow of control will fall through to subsequent cases until a break is reached.</li>
+  <li>A switch statement can have an optional default case, which must appear at the end of the switch. The default case can be used for performing a task when none of the cases is true. No break is needed in the default case.</li>
+</ul>
+<span class="sub_point"> Flow Diagram</span> <br>
+<p><img src="css/switch_statement.jpg" alt=""></p>
+<span class="sub_point"> Example </span> <br>
+<pre>#include <stdio.h>
+ 
+  int main () {
+  
+     /* local variable definition */
+     char grade = 'B';
+  
+     switch(grade) {
+        case 'A' :
+           printf("Excellent!\n" );
+           break;
+        case 'B' :
+        case 'C' :
+           printf("Well done\n" );
+           break;
+        case 'D' :
+           printf("You passed\n" );
+           break;
+        case 'F' :
+           printf("Better try again\n" );
+           break;
+        default :
+           printf("Invalid grade\n" );
+     }
+     
+     printf("Your grade is  %c\n", grade );
+   
+     return 0;
+  }</pre>
+  <p>When the above code is compiled and executed, it produces the following result −</p>
+  <pre>Well done
+    Your grade is B</pre>
+</div>
+		<div class="circle-btn">
+			<a href="c5.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="c7.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

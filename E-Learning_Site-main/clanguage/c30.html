@@ -1,0 +1,118 @@
+
+<html>
+	<head>
+		<title>Codopedia.com:Create Pyramid and Pattern  </title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+		
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+
+		<div id="sidebarContainer"></div>
+		<div class="content">
+			<p id="content_heading">C Programming Code To Create Pyramid and Pattern </p>
+			<div id="content_text">
+        
+<span class="sub_point">Programs to print triangles using *, numbers and characters</span> <br>
+
+<span class="sub_point">Program to print half pyramid using *</span> <br>
+<pre>*
+  * *
+  * * *
+  * * * *
+  * * * * *</pre>
+<span class="sub_point"> Source Code</span> <br>
+<pre>#include<stdio.h>
+  int main() {
+      int i, j, rows;
+      printf("Enter number of rows: ");
+      scanf("%d", &rows);
+      for (i=1; i<=rows; ++i) {
+          for (j=1; j<=i; ++j)
+          { printf("* "); }
+          printf("\n");
+      }
+      return 0;
+  }</pre>
+<span class="sub_point"> Program to print half pyramid a using numbers </span> <br>
+<pre>1
+  1 2
+  1 2 3
+  1 2 3 4
+  1 2 3 4 5</pre>
+  <p>Source Code</p>
+  <pre>#include<stdio.h>
+    int main() {
+        int i,j,rows;
+        printf("Enter number of rows: ");
+        scanf("%d", &rows);
+        for (i=1; i<=rows; ++i) {
+            for (j=1; j<=i; ++j)
+            { printf("%d ",j); }
+            printf("\n");
+        }
+        return 0;
+    }</pre>
+
+<span class="sub_point"> Program to print half pyramid using alphabets</span> <br>
+<pre>A
+  B B
+  C C C
+  D D D D
+  E E E E E</pre>
+  <p>Source Code</p>
+  <pre>#include<stdio.h>
+    int main() {
+        int i, j;
+        char input, alphabet='A';
+        printf("Enter the uppercase character you want to print in last row: ");
+        scanf("%c", &input);
+        for (i=1; i<=(input-'A'+1); ++i) {
+            for (j=1; j<=i; ++j)
+            { printf("%c", alphabet); }
+            ++alphabet;
+            printf("\n");
+        }
+        return 0;
+    }</pre>
+
+</p>
+</div>
+		<div class="circle-btn">
+			<a href="c29.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+<<<<<<< HEAD
+			<a href="assesment_c.php" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+=======
+			<a href="m1.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+>>>>>>> origin/main
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

@@ -1,0 +1,68 @@
+
+<html>
+	<head>
+		<title>Codopedia.com:C "Hello, World!" Program  </title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+<div id="navbarContainer"></div>
+
+		<span class="mid">
+
+		<div id="sidebarContainer"></div>
+		<div class="content">
+			<p id="content_heading">Program to Display "Hello, World!"</p>
+			<div id="content_text">
+        <pre>#include <stdio.h>
+          int main() {
+             // printf() displays the string inside quotation
+             printf("Hello, World!");
+             return 0;
+          }
+          </pre>
+<span class="sub_point">Output</span> <br>
+<p>Hello, World!
+</p>
+<span class="sub_point"> How "Hello, World!" program works?</span> <br>
+<ul>
+  <li>The #include is a preprocessor command that tells the compiler to include the contents of stdio.h (standard input and output) file in the program.</li>
+  <li>The stdio.h file contains functions such as scanf() and printf() to take input and display output respectively.</li>
+  <li>If you use the printf() function without writing #include < stdio.h>, the program will not compile.</li>
+  <li>The execution of a C program starts from the main() function.</li>
+  <li>printf() is a library function to send formatted output to the screen. In this program, printf() displays Hello, World! text on the screen.</li>
+  <li>The return 0; statement is the "Exit status" of the program. In simple terms, the program ends with this statement.
+  </li>
+</ul>
+</div>
+		<div class="circle-btn">
+			<a href="c21.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="c23.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

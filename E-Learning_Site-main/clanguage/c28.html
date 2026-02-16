@@ -1,0 +1,87 @@
+
+<html>
+	<head>
+		<title>Codopedia.com:  </title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+<div id="navbarContainer"></div>
+
+		<span class="mid">
+
+		<div id="sidebarContainer"></div>
+		<div class="content">
+			<p id="content_heading">C Program to Display Characters from A to Z Using Loop </p>
+			<div id="content_text">
+
+<span class="sub_point">Program to Print English Alphabets</span> <br>
+<pre>#include <stdio.h>
+  int main() {
+      char c;
+      for (c = 'A'; c <= 'Z'; ++c)
+          printf("%c ", c);
+      return 0;
+  }</pre>
+<span class="sub_point">Output</span> <br>
+<pre>A B C D E F G H I J K L M N O P Q R S T U V W X Y Z</pre>
+<span class="sub_point"> point </span> <br>
+<p>are used to hold numbers, strings and complex data for manipulation. You will learn in detail about variables in C Variable Types.
+</p>
+
+<span class="sub_point"> Print Lowercase/Uppercase alphabets</span> <br>
+<pre>#include <stdio.h>
+  int main() {
+      char c;
+      printf("Enter u to display uppercase alphabets.\n");
+      printf("Enter l to display lowercase alphabets. \n");
+      scanf("%c", &c);
+      if (c == 'U' || c == 'u') {
+          for (c = 'A'; c <= 'Z'; ++c)
+              printf("%c ", c);
+      } else if (c == 'L' || c == 'l') {
+          for (c = 'a'; c <= 'z'; ++c)
+              printf("%c ", c);
+      } else {
+          printf("Error! You entered an invalid character.");
+      }
+      return 0;
+  }</pre>
+  <span class="sub_point"> Output</span> <br>
+  <pre>Enter u to display uppercase alphabets. 
+    Enter l to display lowercase alphabets. l
+    a b c d e f g h i j k l m n o p q r s t u v w x y z</pre>
+
+</p>
+</div>
+		<div class="circle-btn">
+			<a href="c27.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="c29.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

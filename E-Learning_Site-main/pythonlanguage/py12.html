@@ -1,0 +1,124 @@
+<html>
+	<head>
+		<title> Codopedia Python (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">Scope and Namespaces</p>
+			<div id="content_text">
+				<p>Understanding scope and namespaces is crucial in Python because it determines where variables and functions are accessible and how they interact with each other. Python uses a specific set of rules for managing scope and namespaces. Here's an overview:</p>
+
+<span class="sub_point">1. Scope:</span> <br>
+<p>
+	Scope refers to the region of code where a variable or function is accessible. In Python, there are mainly three levels of scope:
+</p>
+
+<span class="sub_point">Local Scope: </span> <br>
+<p>
+	Variables defined inside a function are in the local scope and can only be accessed within that function.
+	<pre>def my_function():
+		x = 10  # x is in the local scope
+	</pre>
+</p>
+
+<span class="sub_point">Enclosing (or Non-Local) Scope:</span> <br>
+<p>
+	Variables in an enclosing function can be accessed by inner functions. This is often seen in nested functions. 
+	<pre>def outer_function():
+		a = 5  # a is in the enclosing scope
+		def inner_function():
+			print(a)  # inner_function can access a from the enclosing scope
+	</pre>
+</p>
+
+<span class="sub_point">Global Scope: </span> <br>
+<p>
+	Variables defined outside of all functions are in the global scope and can be accessed from anywhere in the code.
+	<pre>y = 20  # y is in the global scope
+		def my_function():
+			print(y)  # my_function can access y from the global scope
+		</pre>
+</p>
+
+<span class="sub_point">2. Namespaces:</span> <br>
+<p>
+	A namespace is a container that holds a set of identifiers (variable names, function names, etc.) and their associated objects. Python uses various namespaces to organize and manage these identifiers. The three main types of namespaces are: <br>
+
+	<li> <b>Local Namespace:</b>Contains identifiers defined within a specific function. Each function has its own local namespace.</li>
+	<li> <b> Enclosing Namespace: </b>Contains identifiers defined in an enclosing (non-local) function when dealing with nested functions.</li>
+	<li> <b>Global Namespace: </b>Contains identifiers defined at the top level of a Python script or module. It is shared across all functions in that script or module.</li>
+	<li> <b>Built-in Namespace:</b> Contains Python's built-in functions and objects, such as print(), len(), and data types like int, str, and list. It's accessible everywhere by default.</li>
+</p>
+
+<span class="sub_point">Example:</span> <br>
+<p>
+	 <pre># Global scope
+		x = 10
+		
+		def outer_function():
+			# Enclosing (non-local) scope
+			y = 5
+			
+			def inner_function():
+				# Local scope
+				z = 2
+				print(x)  # Accesses x from the global scope
+				print(y)  # Accesses y from the enclosing scope
+				print(z)  # Accesses z from the local scope
+		
+			inner_function()
+		
+		outer_function()
+		
+		print(x)  # Accessible in the global scope
+		print(y)  # This will result in an error because y is not in the global scope
+		print(z)  # This will result in an error because z is not in the global scope
+		</pre>
+</p>
+<p>
+
+	<p>
+		In the example above, you can see how scope and namespaces work together. Variables are accessible within their own scope and any higher-level scope but not in lower-level scopes. Understanding how scope and namespaces function is crucial for writing clean, organized, and bug-free Python code.
+	</p>
+
+</div>
+		<div class="circle-btn">
+			<a href="py11.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="py13.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

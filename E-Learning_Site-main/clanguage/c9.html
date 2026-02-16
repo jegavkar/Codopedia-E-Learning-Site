@@ -1,0 +1,141 @@
+
+<html>
+	<head>
+		<title>Codopedia.com:Break & Continue</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+<div id="navbarContainer"></div>
+
+		<span class="mid">
+
+		<div id="sidebarContainer"></div>
+		<div class="content">
+			<p id="content_heading">Break & Continue </p>
+			<div id="content_text">
+				  <p> The break statement in C programming has the following two usages − </p>
+          <li> When a break statement is encountered inside a loop, the loop is immediately terminated and the program control resumes at the next statement following the loop.</li> 
+          <li>It can be used to terminate a case in the switch statement (covered in the next chapter).
+          </li>
+          
+          <p>If you are using nested loops, the break statement will stop the execution of the innermost loop and start executing the next line of code after the block.</p>
+
+<span class="sub_point">Syntax</span> <br>
+<p>The syntax for a break statement in C is as follows −
+</p>
+<pre>break;</pre>
+<span class="sub_point"> Flow Diagram</span> <br>
+<img src="css/c_break_statement.jpg" alt=""> <br>
+<span class="sub_point"> Example</span> <br>
+<pre>Live Demo
+  #include <stdio.h>
+   
+  int main () {
+  
+     /* local variable definition */
+     int a = 10;
+  
+     /* while loop execution */
+     while( a < 20 ) {
+     
+        printf("value of a: %d\n", a);
+        a++;
+      
+        if( a > 15) {
+           /* terminate the loop using break statement */
+           break;
+        }
+     }
+   
+     return 0;
+  }</pre>
+<p>When the above code is compiled and executed, it produces the following result −`</p>
+<pre>value of a: 10
+  value of a: 11
+  value of a: 12
+  value of a: 13
+  value of a: 14
+  value of a: 15</pre>
+
+</p>
+
+<span class="sub_point">continue statement in C</span> <br>
+<p>The continue statement in C programming works somewhat like the break statement. Instead of forcing termination, it forces the next iteration of the loop to take place, skipping any code in between.</p>
+<p>For the for loop, continue statement causes the conditional test and increment portions of the loop to execute. For the while and do...while loops, continue statement causes the program control to pass to the conditional tests.</p>
+
+<span class="sub_point">Syntax</span> <br>
+<p>The syntax for a continue statement in C is as follows −</p>
+<pre>continue;</pre>
+
+<span class="sub_point"> Flow Diagram</span> <br>
+<img src="css/c_continue_statement.jpg" alt=""> <br>
+
+<span class="sub_point">Example</span> <br>
+<pre>#include <stdio.h>
+ 
+  int main () {
+  
+     /* local variable definition */
+     int a = 10;
+  
+     /* do loop execution */
+     do {
+     
+        if( a == 15) {
+           /* skip the iteration */
+           a = a + 1;
+           continue;
+        }
+      
+        printf("value of a: %d\n", a);
+        a++;
+     
+     } while( a < 20 );
+   
+     return 0;
+  }</pre>
+  <p>When the above code is compiled and executed, it produces the following result −
+
+  </p>
+  <pre>value of a: 10
+    value of a: 11
+    value of a: 12
+    value of a: 13
+    value of a: 14
+    value of a: 16
+    value of a: 17
+    value of a: 18
+    value of a: 19</pre>
+</div>
+		<div class="circle-btn">
+			<a href="c8.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="c10.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

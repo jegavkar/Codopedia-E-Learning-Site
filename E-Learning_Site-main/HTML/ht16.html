@@ -1,0 +1,95 @@
+<html>
+	<head>
+		<title> Codopedia HTML (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">HTML Media </p>
+			<div id="content_text"> <br>
+               
+
+<span class="sub_point"> HTML Multimedia :</span> <br>
+<p>
+    Multimedia on the web is sound, music, videos, movies, and animations. <br><br>
+
+    <h3>What is Multimedia?</h3>
+
+    Multimedia comes in many different formats. It can be almost anything you can hear or see, like <br>images, music, sound, videos, records, films, animations, and more.
+<br>
+Web pages often contain multimedia elements of different types and formats.<br>
+
+<h3>Browser Support</h3>
+
+The first web browsers had support for text only, limited to a single font in a single color. <br>
+ <br>
+Later came browsers with support for colors, fonts, images, and multimedia! <br>
+
+
+<h3>Multimedia Formats</h3>
+
+Multimedia elements (like audio or video) are stored in media files.                                     <br>
+<br>
+The most common way to discover the type of a file, is to look at the file extension.<br>
+<br>
+Multimedia files have formats and different extensions like: .wav, .mp3, .mp4, .mpg, .wmv, and .avi.<br>
+
+
+<h3>Common Video Formats</h3>
+
+There are many video formats out there.                            <br>
+ <br>
+The MP4, WebM, and Ogg formats are supported by HTML. <br>
+ <br>
+The MP4 format is recommended by YouTube. <br>
+
+
+
+</p>
+
+        
+   
+        
+  
+
+           
+</div>
+		<div class="circle-btn">
+			<a href="ht15.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="ht17.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

@@ -1,0 +1,68 @@
+
+<html>
+	<head>
+		<title>Codopedia.com:  </title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+<div id="navbarContainer"></div>
+
+		<span class="mid">
+
+		<div id="sidebarContainer"></div>
+		<div class="content">
+			<p id="content_heading">C Program to Find the Size of int, float, double and char</p>
+			<div id="content_text">
+
+<span class="sub_point">Program to Find the Size of Variables</span> <br><pre>#include<stdio.h>
+  int main() {
+      int intType;
+      float floatType;
+      double doubleType;
+      char charType;
+      // sizeof evaluates the size of a variable
+      printf("Size of int: %ld bytes\n", sizeof(intType));
+      printf("Size of float: %ld bytes\n", sizeof(floatType));
+      printf("Size of double: %ld bytes\n", sizeof(doubleType));
+      printf("Size of char: %ld byte\n", sizeof(charType));
+      
+      return 0;
+  }</pre>
+<span class="sub_point">Output</span> <br>
+<pre>Size of int: 4 bytes
+  Size of float: 4 bytes
+  Size of double: 8 bytes
+  Size of char: 1 byte</pre>
+</div>
+		<div class="circle-btn">
+			<a href="c23.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="c25.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

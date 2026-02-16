@@ -1,0 +1,115 @@
+<html>
+	<head>
+		<title> Codopedia Python (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">Lists</p>
+			<div id="content_text">
+				<p>
+					In Python, a list is a versatile and widely used data structure that allows you to store and manage collections of items. Lists are ordered and mutable, meaning you can change their contents after they are created. Here's an overview of how to work with lists in Python:</p>
+
+<span class="sub_point">Creating Lists:</span> <br>
+<p>
+	You can create a list by enclosing a sequence of items in square brackets [], separated by commas. Lists can contain elements of different data types, including numbers, strings, or even other lists.
+</p>
+
+<span class="sub_point">Example:</span> <br>
+<p>
+	<pre>fruits = ["apple", "banana", "cherry"]
+		numbers = [1, 2, 3, 4, 5]
+		mixed_list = [1, "apple", True, [2, 3, 4]]
+		</pre>
+</p>
+
+<span class="sub_point">Accessing Elements:</span> <br>
+<p>
+	You can access individual elements in a list using their index. Indexing starts at 0 for the first element, and negative indices count from the end of the list.
+</p>
+
+<span class="sub_point">Example:</span> <br>
+<p>
+	fruits = ["apple", "banana", "cherry"]
+first_fruit = fruits[0]  # "apple"
+last_fruit = fruits[-1]  # "cherry"
+
+</p>
+
+<span class="sub_point">Modifying Lists:</span> <br>
+<p>
+	Lists are mutable, so you can change their content by assigning new values to elements, appending elements, removing elements, or using various list methods.
+</p>
+
+<span class="sub_point">Example:</span> <br>
+<p>
+	<pre>fruits = ["apple", "banana", "cherry"]
+		fruits[1] = "orange"  # Change the second element
+		fruits.append("strawberry")  # Add an element to the end
+		del fruits[0]  # Remove the first element
+		</pre>
+</p>
+
+<span class="sub_point">List Methods:</span> <br>
+<p>
+	Python provides a variety of methods to work with lists, such as append(), insert(), remove(), pop(), sort(), and len(). These methods allow you to perform operations on lists efficiently.
+</p>
+<span class="sub_point">Example:</span> <br>
+<p>
+	<pre>numbers = [3, 1, 2, 5, 4]
+		numbers.sort()  # Sort the list in ascending order
+		numbers.append(6)  # Add 6 to the end
+		numbers.remove(3)  # Remove the first occurrence of 3
+		length = len(numbers)  # Get the length of the list
+		</pre></p>
+<span class="sub_point">Iterating Over Lists:</span> <br>
+<p>
+	You can use a for loop to iterate over the elements in a list, performing actions on each element.
+</p>
+<span class="sub_point">Example:</span> <br>
+<p>
+	<pre>fruits = ["apple", "banana", "cherry"]
+		for fruit in fruits:
+			print(fruit)
+		</pre></p>
+
+</div>
+		<div class="circle-btn">
+			<a href="py12.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="py14.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

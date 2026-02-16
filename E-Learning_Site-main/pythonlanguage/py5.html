@@ -1,0 +1,116 @@
+<html>
+	<head>
+		<title> Codopedia Python (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">Variables</p>
+			<div id="content_text">
+				<p>Here are some key points highlighting the importance of learning Python:</p>
+
+<span class="sub_point">1.Variable Naming Conventions:</span> <br>
+<p>Variables are case-sensitive, so myVar and myvar are considered different variables.
+	Variable names must start with a letter (a-z, A-Z) or an underscore (_). <br>
+	Variable names can contain letters, numbers, and underscores. <br>
+	Avoid using Python's reserved words (e.g., if, else, for, while, def, etc.) as variable names. <br>
+	Use descriptive names to make your code more readable. For example, use count instead of c.</p>
+<span class="sub_point">2.Data Types in Python:</span> <br>
+<p>Python supports several data types that variables can hold. Here are some of the most common ones: <br> <br>
+	int: Integer data type, e.g., age = 25. <br>
+	float: Floating-point number, e.g., height = 1.75. <br>
+	str: String, e.g., name = "Alice". <br>
+	bool: Boolean, e.g., is_student = True or is_teacher = False. <br>
+	list: Ordered collection of values, e.g., fruits = ['apple', 'banana', 'cherry']. <br>
+	tuple: Ordered, immutable collection, e.g., point = (3, 4). <br>
+	dict: Dictionary, key-value pairs, e.g., person = {'name': 'John', 'age': 30}. <br>
+</p>
+<span class="sub_point">3.Example Usage of Variables:</span> <br>
+<p>Here are some examples to illustrate the use of variables with different data types:
+	<pre>
+		# Integer and Float Variables
+age = 25
+height = 1.75
+
+# String Variable
+name = "Alice"
+
+# Boolean Variables
+is_student = True
+is_teacher = False
+
+# List Variable
+fruits = ['apple', 'banana', 'cherry']
+
+# Tuple Variable
+point = (3, 4)
+
+# Dictionary Variable
+person = {'name': 'John', 'age': 30}
+	</pre>
+</p>
+<span class="sub_point">4.Changing Variable Values:</span> <br>
+<p>You can change the value of a variable simply by reassigning it. For example:
+	<pre>x = 5  # Assigns the value 5 to variable x
+		x = 10  # Updates the value of variable x to 10</pre>
+</p>
+<span class="sub_point">5.Variable Scope:</span> <br>
+<p>Variables can have global or local scope, which determines where in your code they are accessible. <br><br>
+
+	Global variables are defined outside any function and are accessible from anywhere in the code. <br>
+	Local variables are defined within a function and are only accessible within that function.
+<pre>
+	x = 5  # Global variable
+
+def my_function():
+    y = 10  # Local variable
+    print(x)  # Accessing the global variable
+
+my_function()
+print(y)  # This will result in an error because y is a local variable
+
+</pre>
+<p>
+	In summary, variables are a fundamental concept in Python, allowing you to store, manipulate, and work with various types of data. Understanding variable naming conventions, data types, and scope is crucial for effective Python programming.
+</p>
+</p>
+</div>
+		<div class="circle-btn">
+			<a href="py4.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="py6.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

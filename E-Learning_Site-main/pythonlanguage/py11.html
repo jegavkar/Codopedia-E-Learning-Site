@@ -1,0 +1,109 @@
+<html>
+	<head>
+		<title> Codopedia Python (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">Function Arguments</p>
+			<div id="content_text">
+				<p>
+					In Python, function arguments are values that you pass to a function when you call it. These arguments allow you to provide input to the function, which can then use the provided data to perform its task. Python functions can accept various types of arguments, including positional arguments, keyword arguments, default arguments, and variable-length arguments. Here's an overview of these different types of function arguments:</p>
+
+<span class="sub_point">1. Positional Arguments:</span> <br>
+<p>Positional arguments are the most common type of arguments in Python. They are passed to a function in the order in which the function expects them. The order of the arguments matters.</p>
+<span class="sub_point">Example:</span> <br>
+<p>
+	<pre>def add_numbers(x, y):
+		return x + y
+	
+	result = add_numbers(5, 3)  # x = 5, y = 3
+	</pre>
+</p>
+<span class="sub_point">2. Keyword Arguments:
+</span> <br>
+<p>Keyword arguments are passed to a function with a keyword (parameter name) and a value. Using keyword arguments, you can provide the arguments in any order, as long as you specify the parameter name.</p>
+<span class="sub_point">Example: </span> <br>
+<p>
+	<pre>def greet(name, age):
+		return f"Hello, {name}! You are {age} years old."
+	
+	message = greet(age=30, name="Alice")
+	</pre>
+</p>
+<span class="sub_point">3. Default Arguments:</span> <br>
+<p>You can set default values for function parameters. If a value is not provided for a parameter when calling the function, the default value will be used.</p>
+<span class="sub_point">Example:</span> <br>
+<p>
+	<pre>def greet(name, greeting="Hello"):
+		return f"{greeting}, {name}!"
+	
+	message = greet("Bob")  # Uses the default greeting "Hello"
+	</pre>
+</p>
+<span class="sub_point">4. Variable-Length Arguments:</span> <br>
+<p> 
+	Python allows you to create functions that can accept a variable number of arguments. There are two types of variable-length arguments: *args and **kwargs.
+	<li>*args (Arbitrary Positional Arguments): This allows you to pass any number of positional arguments to a function. The arguments are collected into a tuple.</li>
+</p>
+<span class="sub_point">Example:</span> <br>
+<p>
+	<pre>def add_numbers(*args):
+		result = 0
+		for num in args:
+			result += num
+		return result
+	
+	sum = add_numbers(1, 2, 3, 4, 5)
+	</pre>
+	<li>**kwargs (Arbitrary Keyword Arguments): This allows you to pass any number of keyword arguments to a function. The arguments are collected into a dictionary.</li>
+</p>
+<span class="sub_point">Example:</span> <br>
+<p>def print_details(**kwargs):
+    for key, value in kwargs.items():
+        print(f"{key}: {value}")
+
+print_details(name="Alice", age=30, city="New York")
+</p>
+<p>These different types of function arguments provide flexibility when calling functions and allow you to create functions that can handle a variety of input data. You can choose the appropriate type of argument based on the specific requirements of your function.</p>
+
+</div>
+		<div class="circle-btn">
+			<a href="py10.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="py12.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

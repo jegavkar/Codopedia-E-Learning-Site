@@ -1,0 +1,85 @@
+<html>
+	<head>
+		<title> Codopedia.com:Structure</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+		<span class="mid">
+			<object type="text/html" data="menu.html" ></object>
+		<div class="content">
+			<p id="content_heading">C - Program Structure </p>
+			<div id="content_text">
+        
+				  <p> C program basically has the following form: </p>
+          <li>  Preprocessor Commands</li> 
+          <li>Functions</li>
+          <li>Variables</li>
+          <li>Statements & Expressions</li>
+          <li>Comments</li>
+          
+					<p>The following program is written in the C programming language. Open a text file hello.c using vi editor and put the following lines inside that file.</p>
+					<pre>
+						#include <stdio.h>
+
+							int main()
+							{
+								 /* My first program */
+								 printf("Hello, World! \n");
+								 
+								 return 0;
+							}
+					</pre>
+
+<span class="sub_point">	Preprocessor Commands:</span> <br>
+<p>
+These commands tells the compiler to do preprocessing before doing actual compilation. Like #include <stdio.h> is a preprocessor command which tells a C compiler to include stdio.h file before going to actual compilation. You will learn more about C Preprocessors in C Preprocessors.
+</p>
+<span class="sub_point"> Functions:</span> <br>
+<p>
+  are main building blocks of any C Program. Every C Program will have one or more functions and there is one mandatory function which is called main() function. This function is prefixed with keyword int which means this function returns an integer value when it exits. This integer value is retured using return statement. <p>
+
+The C Programming language provides a set of built-in functions. In the above example printf() is a C built-in function which is used to print anything on the screen. Check Builtin function section for more detail.</p>
+<p>
+You will learn how to write your own functions and use them in Using Function.
+</p>
+<span class="sub_point"> Variables: </span> <br>
+<p>are used to hold numbers, strings and complex data for manipulation. You will learn in detail about variables in C Variable Types.
+</p>
+
+<span class="sub_point"> Comments: </span> <br>
+<p>Comments: are used to give additional useful information inside a C Program. All the comments will be put inside /*...*/ as given in the example above. A comment can span through multiple lines.</p>
+
+</p>
+</div>
+		<div class="circle-btn">
+			<a href="c1.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="c3.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

@@ -1,0 +1,72 @@
+<html>
+	<head>
+		<title> Codopedia.com: Variable </title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+<div id="navbarContainer"></div>
+
+		<span class="mid">
+
+		<div id="sidebarContainer"></div>
+		<div class="content">
+			<p id="content_heading">C - Variable Types </p>
+			<div id="content_text">
+				  <p> 
+            A variable is just a named area of storage that can hold a single value (numeric or character). The C language demands that you declare the name of each variable that you are going to use and its type, or class, before you actually try to do anything with it.
+            </p><p>
+            The Programming language C has two main variable types
+          </p>
+          <li> Local Variables</li> 
+          <li>Global Variables</li>
+
+<span class="sub_point">Local Variables</span> <br>
+<p><p>
+  Local variables scope is confined within the block or function where it is defined. Local variables must always be defined at the top of a block. </p><p>
+  
+  When a local variable is defined - it is not initalised by the system, you must initalise it yourself.
+  </p><p>
+  
+  When execution of the block starts the variable is available, and when the block ends the variable 'dies'.
+</p>
+<span class="sub_point"> Global Variables</span> <br>
+<p>Global variable is defined at the top of the program file and it can be visible and modified by any function that may reference it. <p>
+
+  Global variables are initalised automatically by the system when you define them!</p>
+<p>If same variable name is being used for global and local variable then local variable takes preference in its scope. But it is not a good practice to use global variables and local variables with the same name.
+</p>
+<p>i in main function is global and will be incremented to 5. i in func is internal and will be incremented to 11. When control returns to main the internal variable will die and and any reference to i will be to the global.
+</p>
+</div>
+		<div class="circle-btn">
+			<a href="c2.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="c4.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

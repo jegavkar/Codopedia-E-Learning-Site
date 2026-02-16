@@ -1,0 +1,144 @@
+<html>
+	<head>
+		<title> Codopedia HTML (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">HTML Styles - CSS</p>
+			<div id="content_text"> <br>
+                <p>CSS stands for Cascading Style Sheets. <br><br>
+
+					CSS saves a lot of work. It can control the layout of multiple web pages all at once.
+
+
+                     <br><br>
+                   
+                
+                  
+                </p> 
+				
+
+<span class="sub_point">1. What is CSS?:</span> <br>
+<p>
+	Cascading Style Sheets (CSS) is used to format the layout of a webpage. <br> <br>
+
+	With CSS, you can control the color, font, the size of text, the spacing between elements, how <br>elements are positioned and laid out, what background images or background colors are to <br>be used, different displays for different devices and screen sizes, and much more! <br><br>
+        
+
+
+</p>
+<span class="sub_point">2. Using CSS : </span> <br>
+<p>
+	CSS can be added to HTML documents in 3 ways: <br><br>
+<ul>
+	<li>Inline - by using the style attribute inside HTML elements                      </li>
+	<li>Internal - by using a < style> element in the < head> section </li>
+	<li>External - by using a < link> element to link to an external CSS file </li>
+
+</ul>
+	The most common way to add CSS, is to keep the styles in external CSS files. However, in this <br>tutorial we will use inline and internal styles, because this is easier to demonstrate, <br>and easier for you to try it yourself. <br>
+
+
+</p> 
+
+
+
+
+<span class="sub_point">3. Inline CSS:</span> 
+<p>An inline CSS is used to apply a unique style to a single HTML element.   <br>
+<br>
+	An inline CSS uses the style attribute of an HTML element.<br>
+	
+	The following example sets the text color of the < h1> element to blue, and the text color of <br>the < p> element to red:                          <br>  <br>
+  <br>
+   
+   
+	  Example <br><br>
+
+	  <pre>
+		< h1 style="color:blue;">A Blue Heading< /h1>
+
+		< p style="color:red;">A red paragraph.< /p>
+          }</pre>  <br>
+
+
+<br>
+
+</p>
+<span class="sub_point">4. Internal CSS</span> <br> <br>
+<br>
+An internal CSS is used to define a style for a single HTML page. <br>
+
+An internal CSS is defined in the < head> section of an HTML page, within a < style> element. <br>
+
+The following example sets the text color of ALL the < h1> elements (on that page) to blue, and <br>the text color of ALL the < p> elements to red. In addition, the page will be displayed with a <br> "powderblue" background color: <br>
+
+Example:<br><br>
+<pre>< !DOCTYPE html>
+	< html>
+	< head>
+	< style>
+	body {background-color: powderblue;}
+	h1   {color: blue;}
+	p    {color: red;}
+	< /style>
+	< /head>
+	< body>
+	
+	< h1>This is a heading< /h1>
+	< p>This is a paragraph.< /p>
+	
+	< /body>
+	< /html> </pre>
+
+    
+
+</p>
+
+        
+   
+        
+  
+
+           
+</div>
+		<div class="circle-btn">
+			<a href="ht24.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="ht26.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

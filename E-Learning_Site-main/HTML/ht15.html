@@ -1,0 +1,166 @@
+<html>
+	<head>
+		<title> Codopedia HTML (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">HTML Ordered Lists </p>
+			<div id="content_text"> <br>
+                <p>The HTML < ol> tag defines an ordered list. An ordered list can be numerical or  <br>alphabetical. <br><br>
+<h4>Ordered HTML List</h4>
+
+                   
+                    Example <br><br>
+
+                    <pre>
+						< ol>
+							< li>Coffee< /li>
+						 	< li>Tea< /li>
+						 	< li>Milk< /li>
+						  < /ol>
+                </pre>
+
+
+
+
+                  
+                </p> 
+				
+
+<span class="sub_point">1. Ordered HTML List - The Type Attribute :</span> <br>
+<p>
+    The type attribute of the < ol> tag, defines the type of the list item marker: <br><br>
+
+       
+    <pre> <br>
+        Type	 &nbsp;&nbsp;&nbsp;-      Description
+        type="1" &nbsp;&nbsp;&nbsp;- 	The list items will be numbered with numbers (default)
+        type="A" &nbsp;&nbsp;&nbsp;- 	The list items will be numbered with uppercase letters
+        type="a" &nbsp;&nbsp;&nbsp;- 	The list items will be numbered with lowercase letters
+        type="I" &nbsp;&nbsp;&nbsp;- 	The list items will be numbered with uppercase roman numbers
+        type="i" &nbsp;&nbsp;&nbsp;- 	The list items will be numbered with lowercase roman numbers </pre> <br>
+  
+         <br>
+         Numbers: <br><br>
+         <pre>< ol type="1">
+			< li>Coffee< /li>
+			< li>Tea< /li>
+			< li>Milk< /li>
+		  < /ol></pre> <br><br>
+
+          Uppercase Letters: <br><br>
+
+          <pre>< ol type="A">
+			< li>Coffee< /li>
+			< li>Tea< /li>
+			< li>Milk< /li>
+		  < /ol></pre>
+
+
+        
+
+
+</p>
+<span class="sub_point">2. Control List Counting: </span> <br>
+<p>
+    
+    Example<br><br>
+
+   <pre>< ol start="50">      <br>   
+	< li>Coffee< /li> <br>
+	< li>Tea< /li> <br>
+	< li>Milk< /li> <br>
+  < /ol></pre><br> <br>
+
+
+</p> 
+
+
+
+
+<span class="sub_point">3. Nested HTML Lists:</span> 
+<p>Lists can be nested (list inside list): <br>
+
+
+    
+   
+
+    <pre>< ol>
+		< li>Coffee< /li>
+		< li>Tea < /li>
+		  < ol>
+			< li>Black tea< /li>
+			< li>Green tea< /li>
+		  < /ol>
+		< /li>
+		< li>Milk< /li>
+	  < /ol></pre> <br> <br>
+
+
+    
+    
+    
+    
+    
+</p>
+<span class="sub_point">4. Chapter Summary</span> <br> <br>
+<br>
+    <ul>
+		<li> Use the HTML < ol> element to define an ordered list           </li>
+		<li>	Use the HTML type attribute to define the numbering type</li>
+		<li>	Use the HTML < li> element to define a list item</li>
+		<li>	Lists can be nested</li>
+		<li>	List items can contain other HTML elements</li>
+    </ul>
+
+    
+
+</p>
+
+        
+   
+        
+  
+
+           
+</div>
+		<div class="circle-btn">
+			<a href="ht14.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="ht16.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

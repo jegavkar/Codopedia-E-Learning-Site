@@ -1,0 +1,96 @@
+
+<html>
+	<head>
+		<title>Codopedia.com:C - Strings  </title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+<div id="navbarContainer"></div>
+
+		<span class="mid">
+
+		<div id="sidebarContainer"></div>
+		<div class="content">
+			<p id="content_heading">C - Strings </p>
+			<div id="content_text">
+<p>Strings are actually one-dimensional array of characters terminated by a null character '\0'. Thus a null-terminated string contains the characters that comprise the string followed by a null.
+</p>
+<p>The following declaration and initialization create a string consisting of the word "Hello". To hold the null character at the end of the array, the size of the character array containing the string is one more than the number of characters in the word "Hello."
+</p>
+<pre>char greeting[6] = {'H', 'e', 'l', 'l', 'o', '\0'};</pre>
+<p>If you follow the rule of array initialization then you can write the above statement as follows −</p>
+<pre>char greeting[] = "Hello";</pre>
+<p>Following is the memory presentation of the above defined string in C/C++ −</p>
+<p>Actually, you do not place the null character at the end of a string constant. The C compiler automatically places the '\0' at the end of the string when it initializes the array. Let us try to print the above mentioned string −</p>
+<pre>#include <stdio.h>
+
+  int main () {
+  
+     char greeting[6] = {'H', 'e', 'l', 'l', 'o', '\0'};
+     printf("Greeting message: %s\n", greeting );
+     return 0;
+  }</pre>
+  <p>When the above code is compiled and executed, it produces the following result −</p>
+  <pre>Greeting message: Hello</pre>
+  <p>C supports a wide range of functions that manipulate null-terminated strings −</p>
+  <pre>#include <stdio.h>
+    #include <string.h>
+    
+    int main () {
+    
+       char str1[12] = "Hello";
+       char str2[12] = "World";
+       char str3[12];
+       int  len ;
+    
+       /* copy str1 into str3 */
+       strcpy(str3, str1);
+       printf("strcpy( str3, str1) :  %s\n", str3 );
+    
+       /* concatenates str1 and str2 */
+       strcat( str1, str2);
+       printf("strcat( str1, str2):   %s\n", str1 );
+    
+       /* total lenghth of str1 after concatenation */
+       len = strlen(str1);
+       printf("strlen(str1) :  %d\n", len );
+    
+       return 0;
+    }</pre>
+    <p>When the above code is compiled and executed, it produces the following result −</p>
+    <pre>strcpy( str3, str1) :  Hello
+      strcat( str1, str2):   HelloWorld
+      strlen(str1) :  10</pre>
+</div>
+		<div class="circle-btn">
+			<a href="c17.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="c19.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

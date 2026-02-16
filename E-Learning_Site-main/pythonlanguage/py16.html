@@ -1,0 +1,61 @@
+<html>
+	<head>
+		<title> Codopedia Python (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">Sets </p>
+			<div id="content_text">
+				<p>
+					Sets in Python are data structures that represent an unordered collection of unique elements. Here are the key points about sets in Python:</p>
+<ol> <b>Definition: </b> Sets are defined by enclosing a sequence of elements in curly braces {} or by using the set() constructor. For example, my_set = {1, 2, 3} or my_set = set([1, 2, 3]).</ol>
+<ol><b>Uniqueness:</b>Sets can only contain unique elements. Duplicate values are automatically removed.</ol>
+<ol><b>Unordered:</b>Elements in a set are not stored in any particular order, so you can't access them by index.</ol>
+<ol><b>Adding Elements: </b> You can add elements to a set using the add() method. For example, my_set.add(4).</ol>
+<ol><b>Removing Elements: </b>You can remove elements from a set using the remove() method. If the element doesn't exist, it raises an error. To avoid errors, you can use the discard() method instead.</ol>
+<ol><b>Set Operations:</b>Sets support various set operations such as union, intersection, and difference. For example, you can use union() to combine two sets, intersection() to find common elements, and difference() to find elements that are in one set but not in another.</ol>
+<ol><b>Membership: </b>You can check if an element is in a set using the in keyword.</ol>
+<ol><b>Use Cases:</b>Sets are useful for tasks that involve checking for uniqueness or performing set operations. They are often used to remove duplicates from a list or check for common elements between two lists.</ol>
+<ol> <b>Frozensets: </b> Python also provides frozensets, which are immutable sets. Once elements are added to a frozenset, they cannot be changed.</ol>
+<p>Sets are valuable data structures in Python for handling unique collections of data and performing set-related operations efficiently. They are particularly helpful for solving problems involving uniqueness and data manipulation.</p>
+</div>
+		<div class="circle-btn">
+			<a href="py15.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="py17.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

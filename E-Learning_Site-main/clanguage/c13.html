@@ -1,0 +1,145 @@
+
+<html>
+	<head>
+		<title> Codopedia.com:C - Storage Classes</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+<div id="navbarContainer"></div>
+
+		<span class="mid">
+
+		<div id="sidebarContainer"></div>
+		<div class="content">
+			<p id="content_heading">C - Storage Classes</p>
+			<div id="content_text">
+          <p>A storage class defines the scope (visibility) and life time of variables and/or functions within a C Program.</p>
+          <p>There are following storage classes which can be used in a C Program</p>
+          <li>  auto</li> 
+          <li>register</li>
+          <li>static</li>
+          <li>extern</li>
+          
+
+<span class="sub_point">auto - Storage Class</span> <br>
+<p>auto is the default storage class for all local variables.
+</p>
+<pre>
+	{
+            int Count;
+            auto int Month;
+  }</pre>
+  <p>The example above defines two variables with the same storage class. auto can only be used within functions, i.e. local variables.
+
+  </p>
+<span class="sub_point"> register - Storage Class</span> <br>
+<p>register is used to define local variables that should be stored in a register instead of RAM. This means that the variable has a maximum size equal to the register size (usually one word) and cant have the unary '&' operator applied to it (as it does not have a memory location).
+<p>
+  <pre>	{
+    register int  Miles;
+}</pre>
+<span class="sub_point"> point </span> <br>
+<p>are used to hold numbers, strings and complex data for manipulation. You will learn in detail about variables in C Variable Types.
+</p>
+<p>Register should only be used for variables that require quick access - such as counters. It should also be noted that defining 'register' goes not mean that the variable will be stored in a register. It means that it MIGHT be stored in a register - depending on hardware and implimentation restrictions.</p>
+<span class="sub_point">static - Storage Class</span> <br>
+<p>static is the default storage class for global variables. The two variables below (count and road) both have a static storage class.
+</p>
+<pre>	static int Count;
+  int Road;
+
+  {
+      printf("%d\n", Road);
+  }</pre>
+  <p>static variables can be 'seen' within all functions in this source file. At link time, the static variables defined here will not be seen by the object modules that are brought in.
+  </p>
+  <p>static can also be defined within a function. If this is done the variable is initalised at run time but is not reinitalized when the function is called. This inside a function static variable retains its value during vairous calls.
+  </p>
+  <pre>   void func(void);
+   
+    static count=10; /* Global variable - static is the default */
+    
+    main()
+    {
+      while (count--) 
+      {
+          func();
+      }
+    
+    }
+    
+    void func( void )
+    {
+      static i = 5;
+      i++;
+      printf("i is %d and count is %d\n", i, count);
+    }
+    
+    This will produce following result
+    
+    i is 6 and count is 9
+    i is 7 and count is 8
+    i is 8 and count is 7
+    i is 9 and count is 6
+    i is 10 and count is 5
+    i is 11 and count is 4
+    i is 12 and count is 3
+    i is 13 and count is 2
+    i is 14 and count is 1
+    i is 15 and count is 0</pre>
+    <p><b>NOTE : </b> Here keyword void means function does not return anything and it does not take any parameter. You can memoriese void as nothing. static variables are initialized to 0 automatically.
+    </p>
+    <p><b>Definition vs Declaration :</b> Before proceeding, let us understand the difference between defintion and declaration of a variable or function. Definition means where a variable or function is defined in realityand actual memory is allocated for variable or function. Declaration means just giving a reference of a variable and function. Through declaration we assure to the complier that this variable or function has been defined somewhere else in the program and will be provided at the time of linking. In the above examples char *func(void) has been put at the top which is a declaration of this function where as this function has been defined below to main() function.</p>
+    <p>There is one more very important use for 'static'. Consider this bit of code.</p>
+    <pre>   char *func(void);
+
+      main()
+      {
+         char *Text1;
+         Text1 = func();
+      }
+   
+      char *func(void)
+      {
+         char Text2[10]="martin";
+         return(Text2);
+      }
+   </pre>
+   <p>Now, 'func' returns a pointer to the memory location where 'text2' starts BUT text2 has a storage class of 'auto' and will disappear when we exit the function and could be overwritten but something else. The answer is to specify</p>
+   <pre>   static char Text[10]="martin";</pre>
+   <p>The storage assigned to 'text2' will remain reserved for the duration if the program.</p>
+
+</p>
+</div>
+		<div class="circle-btn">
+			<a href="c12.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="c14.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

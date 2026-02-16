@@ -1,0 +1,81 @@
+
+<html>
+	<head>
+		<title>Codopedia.com:if Condition</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+<div id="navbarContainer"></div>
+
+		<span class="mid">
+
+		<div id="sidebarContainer"></div>
+		<div class="content">
+			<p id="content_heading">C - if Condition </p>
+			<div id="content_text">
+          <p> An if statement consists of a Boolean expression followed by one or more statements. </p> 
+          <pre>if(boolean_expression) {
+            /* statement(s) will execute if the boolean expression is true */
+         }</pre> 
+          <p>If the Boolean expression evaluates to true, then the block of code inside the 'if' statement will be executed. If the Boolean expression evaluates to false, then the first set of code after the end of the 'if' statement (after the closing curly brace) will be executed.</p>
+          <p>C programming language assumes any non-zero and non-null values as true and if it is either zero or null, then it is assumed as false value.</p>
+
+<span class="sub_point">Flow Diagram</span> <br>
+<p>
+  <img src="css/if.jpeg" alt="">
+</p>
+<span class="sub_point"> Example</span> <br>
+<pre>Live Demo
+  #include <stdio.h>
+   
+  int main () {
+  
+     /* local variable definition */
+     int a = 10;
+   
+     /* check the boolean condition using if statement */
+    
+     if( a < 20 ) {
+        /* if condition is true then print the following */
+        printf("a is less than 20\n" );
+     }
+     
+     printf("value of a is : %d\n", a);
+   
+     return 0;
+  }</pre>
+<p>
+When the above code is compiled and executed, it produces the following result −</p>
+<pre>a is less than 20;
+  value of a is : 10</pre>
+</div>
+		<div class="circle-btn">
+			<a href="c4.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="c6.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

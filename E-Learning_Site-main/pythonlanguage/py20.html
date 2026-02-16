@@ -1,0 +1,82 @@
+<html>
+	<head>
+		<title> Codopedia Python (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">with Statement</p>
+			<div id="content_text">
+				<p>
+					The with statement in Python is used for resource management, particularly when dealing with file I/O, network connections, and database connections. It ensures that resources are properly acquired and released, even if an exception occurs. The with statement creates a context in which resources are managed and automatically cleaned up.</p>
+					<br>
+					<p>Here's how the with statement works:</p>
+					<br>
+
+<span class="sub_point">Opening a Resource:</span> <br>
+<p>
+	You use the with statement to open a resource, such as a file, network connection, or database connection. This is typically done using a function or a method that supports the with statement. For example, opening a file using open(): 
+	<pre>with open('file.txt', 'r') as file:
+		# Code that uses the file
+	# File is automatically closed when exiting the 'with' block
+	</pre>
+</p>
+
+<span class="sub_point">Indentation Block: </span> <br>
+<p>
+	The code block inside the with statement is indented. This is where you work with the resource.
+</p>
+
+<span class="sub_point">Automatic Cleanup: </span> <br>
+<p>
+	After the code block is executed or if an exception occurs, the resource is automatically closed or released. In the case of files, it is automatically closed. For other resources, any necessary cleanup actions are performed.
+</p>
+<p>The main benefit of the with statement is that it guarantees proper resource management and prevents resource leaks. You don't need to explicitly close the resource or worry about cleaning up, as Python handles it for you. It also leads to more readable and concise code.</p>
+<br>
+<p>Common use cases for the with statement include:</p>
+<br>
+<li>Reading and writing files.</li>
+<li>Working with database connections (e.g., using the sqlite3 module).</li>
+<li>Network socket connections.</li>
+<li>Working with locks for multi-threading or multi-processing.</li>
+<p>By using the with statement, you ensure that resources are properly managed and released, which can help prevent bugs and improve the overall reliability of your code.</p>
+</div>
+		<div class="circle-btn">
+			<a href="py19.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="py21.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

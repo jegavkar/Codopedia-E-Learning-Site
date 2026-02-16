@@ -1,0 +1,124 @@
+<html>
+	<head>
+		<title> Codopedia HTML (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">HTML YouTube Videos </p>
+			<div id="content_text"> <br>
+                <p>The easiest way to play videos in HTML, is to use YouTube.
+
+
+                     <br><br>
+                   
+                
+                  
+                </p> 
+				
+
+<span class="sub_point">1. Struggling with Video Formats? :</span> <br>
+<p>
+    Converting videos to different formats can be difficult and time-consuming.             <br>
+ <br>
+    An easier solution is to let YouTube play the videos in your web page. <br>
+        
+
+
+</p>
+<span class="sub_point">2. YouTube Video Id : </span> <br>
+<p>
+    YouTube will display an id (like tgbNymZ7vqY), when you save (or play) a video. <br>
+
+You can use this id, and refer to your video in the HTML code.            <br>          <br>
+<br>
+
+
+
+
+</p> 
+
+
+
+
+<span class="sub_point">3. Playing a YouTube Video in HTML:</span> 
+<p>To play your video on a web page, do the following:                              <br>  <br>
+  <br>
+    Upload the video to YouTube  <br>
+    Take a note of the video id  <br>
+    Define an < iframe> element in your web page  <br>
+    Let the src attribute point to the video URL  <br>
+    Use the width and height attributes to specify the dimension of the player  <br>
+    Add any other parameters to the URL (see below)<br>  <br>
+    
+   
+	  Example <br><br>
+
+	  <pre>
+        < iframe width="420" height="315"
+        src="https://www.youtube.com/embed/tgbNymZ7vqY">
+        </ iframe></pre>  <br>
+
+
+
+</p>
+<span class="sub_point">4. HTML Audio - Methods, Properties, and Events</span> <br> <br>
+<br>
+You can let your video start playing automatically when a user visits the page, by adding br <br>autoplay=1 to the YouTube URL. However, automatically starting a video is annoying for your <br>visitors!<br> <br>
+
+
+YouTube - Autoplay + Muted <br><br>
+<pre>< iframe width="420" height="315"
+src="https://www.youtube.com/embed/tgbNymZ7vqY?autoplay=1&mute=1">
+< /iframe> </pre>
+
+    
+
+</p>
+
+        
+   
+        
+  
+
+           
+</div>
+		<div class="circle-btn">
+			<a href="ht19.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="ht21.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

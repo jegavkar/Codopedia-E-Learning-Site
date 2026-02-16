@@ -1,0 +1,99 @@
+<html>
+	<head>
+		<title> Codopedia Python (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">Tuples</p>
+			<div id="content_text">
+				<p>Tuples in Python are similar to lists, but they are immutable, which means their elements cannot be changed after creation. Here are the key points about tuples in Python:</p>
+
+<span class="sub_point">Definition: </span> <br>
+<p>
+	Tuples are defined by enclosing a sequence of values in parentheses (). For example, my_tuple = (1, 2, 3).
+</p>
+
+<span class="sub_point">Immutability: </span> <br>
+<p>
+	Tuples are immutable, which means you cannot change, add, or remove elements once a tuple is created. This makes them suitable for data that should not be modified.
+
+
+</p>
+
+<span class="sub_point">Accessing Elements:</span> <br>
+<p>
+	You can access elements in a tuple using indexing, just like with lists. For example, first_element = my_tuple[0].
+</p>
+
+<span class="sub_point">Iterating: </span> <br>
+<p>
+	You can iterate through a tuple using a for loop, similar to lists.
+</p>
+
+<span class="sub_point">Use Cases: </span> <br>
+<p>
+	Tuples are often used to represent collections of related data that should not change, such as coordinates (x, y), dates (year, month, day), and database records.
+</p>
+
+<span class="sub_point">Packing and Unpacking: </span> <br>
+<p>
+	Tuples allow for packing and unpacking values. You can assign multiple variables at once by "unpacking" a tuple, and you can create a tuple by "packing" values together.
+	<pre># Packing values into a tuple
+		coordinates = (3, 4)
+		
+		# Unpacking a tuple into variables
+		x, y = coordinates
+		</pre>
+</p>
+
+<span class="sub_point">Tuple Methods: </span> <br>
+<p>
+	Tuples have a few methods like count() to count occurrences of a value and index() to find the index of a value.
+</p>
+<span class="sub_point">Immutability Benefits:</span> <br>
+<p>
+	Immutability can provide performance benefits and safety in certain scenarios, and it allows tuples to be used as keys in dictionaries.
+</p>
+
+<p>Tuples are a valuable data structure in Python when you need to represent fixed collections of data that should not be modified. Their immutability ensures data integrity and can be advantageous in various programming situations.</p>
+</div>
+		<div class="circle-btn">
+			<a href="py13.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="py15.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

@@ -1,0 +1,169 @@
+<html>
+	<head>
+		<title> Codopedia HTML (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">HTML Form Attributes </p>
+			<div id="content_text"> <br>
+                <p>This chapter describes the different attributes for the HTML < form> element. <br>
+
+                    
+                </p> 
+				
+
+<span class="sub_point">1. The Action Attribute:</span> <br>
+<p>
+    The action attribute defines the action to be performed when the form is submitted. <br>
+
+Usually, the form data is sent to a file on the server when the user clicks on the submit button. <br>
+
+In the example below, the form data is sent to a file called "action_page.php". This file contains a <br>
+server-side script that handles the form data: <br>
+
+Example <br><br>
+On submit, send form data to "action_page.php": <br>
+
+
+    <pre>< form action="/action_page.php"> <br>
+        < label for="fname">First name:< /label>< br> <br>
+        < input type="text" id="fname" name="fname" value="John">< br> <br>
+        < label for="lname">Last name:< /label>< br> <br>
+        < input type="text" id="lname" name="lname" value="Doe">< br>< br> <br>
+        < input type="submit" value="Submit">
+      < /form>
+      
+        </pre>
+
+         <br>
+
+
+</p>
+<span class="sub_point">2. The Target Attribute: </span> <br>
+<p>The target attribute specifies where to display the response that is received after submitting the <br>form. <br>
+
+    The target attribute can have one of the following values: <br>
+    
+    Here are some examples: <br> <br>
+     _blank -	&nbsp;&nbsp;	The response is displayed in a new window or tab <br>
+     _self - &nbsp;&nbsp;	The response is displayed in the current window <br>
+     _parent -	&nbsp;&nbsp;	The response is displayed in the parent frame <br>
+     _top - &nbsp;&nbsp;	The response is displayed in the full body of the window <br>
+     framename - &nbsp;&nbsp;	The response is displayed in a named iframe <br>
+
+     The default value is _self which means that the response will open in the current window. <br>
+
+     Example <br><br>
+Here, the submitted result will open in a new browser tab: <br> <br>
+
+<pre>< form action="/action_page.php" target="_blank">< /form></pre>
+    
+
+</p>
+
+
+<span class="sub_point">3. The Method Attribute:</span> 
+<p>The method attribute specifies the HTTP method to be used when submitting the form data. <br><br>
+
+    The form-data can be sent as URL variables (with method="get") or as HTTP post transaction (with <br>method="post"). <br>
+    
+    The default HTTP method when submitting form data is GET. <br>
+    
+    Example <br><br>
+    This example uses the GET method when submitting the form data: <br>
+
+<pre>< form action="/action_page.php" method="get"> </pre>
+
+Example <br><br>
+This example uses the POST method when submitting the form data: <br><br>
+
+<pre>< form action="/action_page.php" method="post"></pre> <br><br>
+
+<h3><b>Notes on GET:</b></h3>
+
+Appends the form data to the URL, in name/value pairs. <br>
+NEVER use GET to send sensitive data! (the submitted form data is visible in the URL!). <br>
+The length of a URL is limited (2048 characters). <br>
+Useful for form submissions where a user wants to bookmark the result. <br>
+GET is good for non-secure data, like query strings in Google. <br> <br>
+
+<h3><b>Notes on POST:</b></h3>
+
+    Appends the form data inside the body of the HTTP request (the submitted form data is not shown in <br>the URL). <br>
+    POST has no size limitations, and can be used to send large amounts of data. <br>
+    Form submissions with POST cannot be bookmarked <br> <br>
+
+    
+    
+    
+    
+    
+</p>
+<span class="sub_point">4. The Autocomplete Attribute</span> <br>
+<p><br>The autocomplete attribute specifies whether a form should have autocomplete on or off. <br><br>
+
+    When autocomplete is on, the browser automatically complete values based on values that the user has <br>entered before. <br>
+    
+    Example <br><br>
+    A form with autocomplete on: <br><br>
+
+    <pre>< form action="/action_page.php" autocomplete="on">< /form></pre> <br>
+
+
+
+</p>
+
+        
+   
+        <span class="sub_point">5. The Novalidate Attribute:</span> <br>
+        <p>The novalidate attribute is a boolean attribute.
+
+            When present, it specifies that the form-data (input) should not be validated when submitted. <br><br>
+            
+            Example <br><br>
+            A form with a novalidate attribute: <br>
+            
+            
+        <pre>< form action="/action_page.php" novalidate></pre></p>
+
+           
+</div>
+		<div class="circle-btn">
+			<a href="ht9.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="ht11.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

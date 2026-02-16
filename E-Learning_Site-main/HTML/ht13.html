@@ -1,0 +1,158 @@
+<html>
+	<head>
+		<title> Codopedia HTML (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">HTML Lists </p>
+			<div id="content_text"> <br>
+                <p>HTML lists allow web developers to group a set of related items in lists. <br><br>
+
+                    Example <br><br>
+
+                    <pre>
+                        An unordered HTML list: <br>
+
+                        Item <br>
+                        Item<br>
+                        Item<br>
+                        Item<br><br>
+                        An ordered HTML list: <br><br>
+                        
+                        1.First item   <br>
+                        2.Second item<br>
+                        3.Third item<br>
+                        4.Fourth item<br><br>
+                </pre>
+
+
+
+
+                  
+                </p> 
+				
+
+<span class="sub_point">1. Unordered HTML List :</span> <br>
+<p>
+    An unordered list starts with the < ul> tag. Each list item starts with the < li> tag. <br>
+
+        The list items will be marked with bullets (small black circles) by default: <br><br>
+
+        example <br> <br>
+    <pre>
+        < ul> <br>
+            < li>Coffee< /li> <br>
+            < li>Tea< /li> <br>
+            < li>Milk< /li> <br>
+          < /ul> </pre> <br>
+  
+
+
+        
+
+
+</p>
+<span class="sub_point">2. Ordered HTML List: </span> <br>
+<p>An ordered list starts with the < ol> tag. Each list item starts with the < li> tag. <br>
+
+    The list items will be marked with numbers by default:: <br>
+    
+    Example<br><br>
+
+   <pre>< ol>                 <br>
+    < li>Coffee< /li> <br>
+    < li>Tea< /li> <br>
+    < li>Milk< /li> <br>
+  < /ol></pre><br> <br>
+
+
+</p> 
+
+
+
+
+<span class="sub_point">3. HTML Description Lists:</span> 
+<p>HTML also supports description lists. <br>
+
+    A description list is a list of terms, with a description of each term. <br>
+    
+    The < dl> tag defines the description list, the < dt> tag defines the term (name), and the < dd> tag <br>describes each term:<br>
+
+    <pre>< dl>                                     <br>
+        < dt>Coffee< /dt> <br>
+        < dd>- black hot drink< /dd> <br>
+        < dt>Milk< /dt> <br>
+        < dd>- white cold drink< /dd> <br>
+      < /dl></pre> <br> <br>
+
+
+    
+    
+    
+    
+    
+</p>
+<span class="sub_point">4. HTML List Tags</span> <br> <br>
+
+    
+
+    <pre>
+        Tag	 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  -  Description
+        < ul>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  -  	Defines an unordered list
+        < ol>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  -  	Defines an ordered list
+        < li>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  -  	Defines a list item
+        < dl>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  -  	Defines a description list
+        < dt>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;  -  	Defines a term in a description list
+        < dd>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; -  	Describes the term in a description list</pre> <br>
+
+    
+
+</p>
+
+        
+   
+        
+  
+
+           
+</div>
+		<div class="circle-btn">
+			<a href="ht12.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="ht14.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

@@ -1,0 +1,86 @@
+
+<html>
+	<head>
+		<title>Codopedia.com:C Program to Swap Two Numbers  </title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+<div id="navbarContainer"></div>
+
+		<span class="mid">
+			<div id="sidebarContainer"></div>
+		<div class="content">
+			<p id="content_heading">C Program to Swap Two Numbers </p>
+			<div id="content_text">
+<span class="sub_point">Swap Numbers Using Temporary Variable</span> <br><pre>#include<stdio.h>
+  int main() {
+        double first, second, temp;
+        printf("Enter first number: ");
+        scanf("%lf", &first);
+        printf("Enter second number: ");
+        scanf("%lf", &second);
+        // Value of first is assigned to temp
+        temp = first;
+        // Value of second is assigned to first
+        first = second;
+        // Value of temp (initial value of first) is assigned to second
+        second = temp;
+        printf("\nAfter swapping, firstNumber = %.2lf\n", first);
+        printf("After swapping, secondNumber = %.2lf", second);
+        return 0;
+  }
+  </pre>
+<span class="sub_point"> Output</span> <br>
+<pre>Enter first number: 1.20
+  Enter second number: 2.45
+  
+  After swapping, firstNumber = 2.45
+  After swapping, secondNumber = 1.20</pre>
+</div>
+		<div class="circle-btn">
+			<a href="c24.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="c26.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+		<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+		<script>
+			$(document).ready(function () {
+				// Load sidebar content dynamically
+				$('#sidebarContainer').load('sidebar.html');
+	
+				// Your existing JavaScript for handling sidebar interactions goes here
+	
+				// Redirect to link on click
+				$('nav a').on('click', function () {
+					var link = $(this).attr('href');
+					$('iframe').attr('src', link);
+				});
+			});
+		</script>
+	</body>
+</html>

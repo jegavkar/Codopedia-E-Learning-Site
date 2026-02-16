@@ -1,0 +1,97 @@
+<html>
+	<head>
+		<title> Codopedia Python (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">String Methods and Formatting</p>
+			<div id="content_text">
+				<p>
+					Working with strings in Python often involves using various string methods for manipulation and formatting. Here's an overview of common string methods and string formatting techniques:</p>
+
+<span class="sub_point">String Methods:</span> <br>
+<p>
+<li><b>str.upper() and str.lower():</b><p>These methods convert a string to all uppercase or lowercase letters, respectively.</p><pre>text = "Hello, World"
+	uppercase = text.upper()  # "HELLO, WORLD"
+	lowercase = text.lower()  # "hello, world"
+	</pre></li>
+<li><b>str.strip(), str.lstrip(), and str.rstrip():</b><p>These methods remove whitespace characters from the beginning and/or end of a string.</p><pre>text = "  Python  "
+	stripped = text.strip()  # "Python"
+	</pre></li>
+<li><b>str.replace():</b><p> This method replaces a substring with another substring in a string.</p><pre>text = "I love Python"
+	new_text = text.replace("Python", "programming")  # "I love programming"
+	</pre></li>
+<li><b>str.split(): </b><p>This method splits a string into a list of substrings based on a specified delimiter (default is space).</p><pre>text = "apple, banana, cherry"
+	fruits = text.split(", ")  # ['apple', 'banana', 'cherry']
+	</pre></li>
+<li><b>str.join(): </b><p>This method joins a list of strings into one string, using the original string as a separator.</p><pre>fruits = ['apple', 'banana', 'cherry']
+	text = ", ".join(fruits)  # "apple, banana, cherry"
+	</pre></li>
+<li><b>str.find() and str.index():</b><p>These methods search for a substring in a string and return its index. find() returns -1 if the substring is not found, while index() raises an error.</p><pre>text = "Python is fun"
+	position1 = text.find("is")  # 7
+	position2 = text.index("fun")  # 11
+	</pre></li>
+<li><b>str.startswith() and str.endswith():</b><p>These methods check if a string starts or ends with a specified substring, returning a Boolean value.</p><pre>text = "Hello, World"
+	starts_with_hello = text.startswith("Hello")  # True
+	ends_with_world = text.endswith("world")  # False
+	</pre></li>
+</p>
+
+<span class="sub_point">String Formatting:</span> <br>
+<p>
+	<li><b>f-strings: </b> <p> Introduced in Python 3.6, f-strings provide a convenient way to embed expressions within strings. Place an 'f' or 'F' before the string and use curly braces {} to enclose the expressions.</p> <pre>name = "Alice"
+		age = 30
+		message = f"Hello, {name}! You are {age} years old."
+		</pre></li>
+	<li><b>str.format():</b> <p>This method allows you to insert values into a string using placeholders within the string and providing the values as arguments to the format() method.</p> <pre>name = "Bob"
+		age = 25
+		message = "Hello, {}! You are {} years old.".format(name, age)
+		</pre></li>
+	<li><b>% Operator:/b> <p>String formatting can also be achieved using the % operator. This method is older and less recommended but still supported.</p> <pre>name = "Carol"
+		age = 35
+		message = "Hello, %s! You are %d years old." % (name, age)
+		</pre></li>
+</p>
+<p>String methods and formatting techniques are essential for manipulating and presenting text data in Python. These tools allow you to create dynamic, readable, and well-structured strings for various applications, such as user interfaces and data processing.</p>
+
+</div>
+		<div class="circle-btn">
+			<a href="py17.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="py19.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

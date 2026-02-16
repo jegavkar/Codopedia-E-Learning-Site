@@ -1,0 +1,86 @@
+<html>
+	<head>
+		<title> Codopedia Python (Introduction)</title>
+		<link rel="stylesheet" href="css\page.css">
+		<link rel="stylesheet" href="css/font/fontawesome/css/all.min.css">
+		<link rel="stylesheet" href="css/news.css">
+
+	</head>
+	<body id="body">
+		<div id="navbarContainer"></div>
+
+
+		<span class="mid">
+
+		<div class="newsfeed">
+			
+			<main>
+				<div class="news-article">
+					<h2 class="news-title"><a href="news/news1.html">The World Must Act Now On AI - By Rishi Sunak</a></h2>
+					<p class="news-content">I believe nothing in our foreseeable future will transform our lives more than artificial intelligence. Like the coming of electricity or the birth of the internet, it will bring new knowledge, new opportunities for economic growth, new advances in human capability, and the chance to solve global problems we once thought beyond us.</p>
+				</div>
+				<div class="news-article">
+					<h2 class="news-title"><a href="news/news2.html">Breaking News: Example News Headline</a></h2>
+					<p class="news-content">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam non mauris id justo tincidunt eleifend ac nec ipsum.</p>
+				</div>
+				<div class="news-article">
+					<h2 class="news-title"><a href="news/news2.html">Breaking News: Example News Headline</a></h2>
+					<p class="news-content">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam non mauris id justo tincidunt eleifend ac nec ipsum.</p>
+				</div>
+				<div class="news-article">
+					<h2 class="news-title"><a href="news/news2.html">Breaking News: Example News Headline</a></h2>
+					<p class="news-content">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam non mauris id justo tincidunt eleifend ac nec ipsum.</p>
+				</div>
+				<div class="news-article">
+					<h2 class="news-title"><a href="news/news2.html">Breaking News: Example News Headline</a></h2>
+					<p class="news-content">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam non mauris id justo tincidunt eleifend ac nec ipsum.</p>
+				</div>
+				<div class="news-article">
+					<h2 class="news-title"><a href="news/news2.html">Breaking News: Example News Headline</a></h2>
+					<p class="news-content">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam non mauris id justo tincidunt eleifend ac nec ipsum.</p>
+				</div>
+				<div class="news-article">
+					<h2 class="news-title"><a href="news/news2.html">Breaking News: Example News Headline</a></h2>
+					<p class="news-content">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam non mauris id justo tincidunt eleifend ac nec ipsum.</p>
+				</div>
+				<div class="news-article">
+					<h2 class="news-title"><a href="news/news2.html">Breaking News: Example News Headline</a></h2>
+					<p class="news-content">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam non mauris id justo tincidunt eleifend ac nec ipsum.</p>
+				</div>
+			</main>
+
+		</div>
+		<div class="news-right-content">
+			
+
+				<div class="side-news-article">
+					<h4 class="side-news-title">Breaking News: Example News Headline</h4>
+				</div>
+
+
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+		
+	</body>
+</html>

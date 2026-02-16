@@ -1,0 +1,103 @@
+<html>
+	<head>
+		<title> Codopedia Python (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">Custom Exceptions</p>
+			<div id="content_text">
+				<p>
+					In Python, you can define custom exceptions by creating new classes that inherit from the built-in Exception class or its subclasses. Custom exceptions allow you to handle specific errors or exceptional conditions in your code more effectively. Here's how to create and use custom exceptions:</p>
+
+<span class="sub_point">1. Define a Custom Exception Class:</span> <br>
+<p>
+	Create a new class that inherits from Exception or another built-in exception class. You can add your own attributes and methods to the class to provide additional information or functionality.
+	<pre>class MyCustomError(Exception):
+		def __init__(self, message):
+			super().__init__(message)
+			self.error_code = 1001  # Custom attribute
+	</pre>
+</p>
+
+<span class="sub_point">2. Raise the Custom Exception:</span> <br>
+<p>
+	In your code, when you encounter a situation that warrants the use of your custom exception, raise it using the raise statement.
+	<pre>def my_function(value):
+		if value < 0:
+			raise MyCustomError("Value cannot be negative")
+	</pre>
+</p>
+
+<span class="sub_point">3.Handling Custom Exceptions:</span> <br>
+<p>
+	You can catch and handle your custom exceptions using the try and except blocks, just like you would with built-in exceptions.
+	<pre>try:
+		my_function(-5)
+	except MyCustomError as e:
+		print(f"Custom error: {e}")
+	</pre>
+</p>
+
+<span class="sub_point">4. Custom Attributes and Methods:</span> <br>
+<p>
+	You can include custom attributes and methods in your custom exception class to provide additional information or behaviors.
+	<pre>try:
+		my_function(-5)
+	except MyCustomError as e:
+		print(f"Custom error: {e}")
+		print(f"Error code: {e.error_code}")
+	</pre>
+</p>
+
+<span class="sub_point">5. Hierarchy of Custom Exceptions:</span> <br>
+<p>
+	You can create a hierarchy of custom exceptions by defining multiple exception classes that inherit from one another. This allows you to handle related exceptions differently in your code.
+	<pre>class MyValidationError(MyCustomError):
+		def __init__(self, field):
+			super().__init__(f"Validation error in field {field}")
+	</pre>
+</p>
+
+<p>Custom exceptions are useful when you need to create meaningful and specific error messages for your code. They make it easier to identify and handle exceptional conditions and provide valuable information for debugging and troubleshooting.</p>
+
+</div>
+		<div class="circle-btn">
+			<a href="py21.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="py23.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

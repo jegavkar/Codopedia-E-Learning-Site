@@ -1,0 +1,142 @@
+<html>
+	<head>
+		<title> Codopedia HTML (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">HTML Audio </p>
+			<div id="content_text"> <br>
+                <p>TThe HTML <audio> element is used to play an audio file on a web page.
+
+                     <br><br>
+                   
+                
+                  
+                </p> 
+				
+
+<span class="sub_point">1. The HTML < video> Element :</span> <br>
+<p>
+    The HTML < audio> Element
+        Example <br><br>
+
+       
+    <pre> <br>
+        < audio controls>
+            < source src="horse.ogg" type="audio/ogg">
+            < source src="horse.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+          < /audio></pre> <br>
+  
+
+        
+
+
+</p>
+<span class="sub_point">2. HTML Audio - How It Works: </span> <br>
+<p>
+    
+    The controls attribute adds audio controls, like play, pause, and volume.                     <br>
+<br>
+    The < source> element allows you to specify alternative audio files which the browser choose <br> from. The browser will use the first recognized format.
+     <br>
+    The text between the < audio> and < /audio> tags will only be displayed in browsers that do <br>not support the < audio> element.< br>support the < video> element. <br><br>
+
+
+
+</p> 
+
+
+
+
+<span class="sub_point">3. HTML < audio> Autoplay:</span> 
+<p>To start an audio file automatically, use the autoplay attribute: <br>
+    
+   
+<br>
+    <pre>< audio controls autoplay>
+		< source src="horse.ogg" type="audio/ogg">
+		< source src="horse.mp3" type="audio/mpeg">
+	  Your browser does not support the audio element.
+	  < /audio></pre> <br> <br>
+
+
+
+	  Add muted after autoplay to let your audio file start playing automatically (but muted): <br>
+
+	  Example <br><br>
+
+	  <pre>< audio controls autoplay muted>
+		< source src="horse.ogg" type="audio/ogg">
+		< source src="horse.mp3" type="audio/mpeg">
+	  Your browser does not support the audio element.
+	  < /audio></pre>
+
+
+
+     
+    
+    
+    
+    
+    
+</p>
+<span class="sub_point">4. HTML Audio - Methods, Properties, and Events</span> <br> <br>
+<br>
+The HTML DOM defines methods, properties, and events for the < audio> element.                  <br>
+  <br>
+	This allows you to load, play, and pause audios, as well as set duration and volume.  <br>
+	  <br>
+	There are also DOM events that can notify you when an audio begins to play, is paused, etc. <br> <br>
+
+    
+
+</p>
+
+        
+   
+        
+  
+
+           
+</div>
+		<div class="circle-btn">
+			<a href="ht17.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="ht19.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

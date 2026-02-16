@@ -1,0 +1,103 @@
+
+<html>
+	<head>
+		<title>Codopedia.com: Largest Number Among Three Numbers</p> </title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+<div id="navbarContainer"></div>
+
+		<span class="mid">
+
+		<div id="sidebarContainer"></div>
+		<div class="content">
+			<p id="content_heading">C Program to Find the Largest Number Among Three Numbers</p>
+			<div id="content_text">
+        
+
+<span class="sub_point">Example 1: Using if Statement</span> <br>
+<pre>#include <stdio.h>
+  int main() {
+      double n1, n2, n3;
+      printf("Enter three different numbers: ");
+      scanf("%lf %lf %lf", &n1, &n2, &n3);
+      if (n1 >= n2 && n1 >= n3)
+          printf("%.2f is the largest number.", n1);
+      if (n2 >= n1 && n2 >= n3)
+          printf("%.2f is the largest number.", n2);
+      if (n3 >= n1 && n3 >= n2)
+          printf("%.2f is the largest number.", n3);
+      return 0;
+  }</pre>
+<span class="sub_point">Example 2: Using if...else Ladder</span> <br><pre>#include <stdio.h>
+  int main() {
+      double n1, n2, n3;
+      printf("Enter three numbers: ");
+      scanf("%lf %lf %lf", &n1, &n2, &n3);
+      if (n1 >= n2 && n1 >= n3)
+          printf("%.2lf is the largest number.", n1);
+      else if (n2 >= n1 && n2 >= n3)
+          printf("%.2lf is the largest number.", n2);
+      else
+          printf("%.2lf is the largest number.", n3);
+      return 0;
+  }</pre>
+<span class="sub_point"> Example 3: Using Nested if...else </span> <br>
+<pre>#include <stdio.h>
+  int main() {
+      double n1, n2, n3;
+      printf("Enter three numbers: ");
+      scanf("%lf %lf %lf", &n1, &n2, &n3);
+      if (n1 >= n2) {
+          if (n1 >= n3)
+              printf("%.2lf is the largest number.", n1);
+          else
+              printf("%.2lf is the largest number.", n3);
+      } else {
+          if (n2 >= n3)
+              printf("%.2lf is the largest number.", n2);
+          else
+              printf("%.2lf is the largest number.", n3);
+      }
+      return 0;
+  }</pre>
+
+<span class="sub_point"> The output of all these programs above will be the same.</span> <br>
+
+<pre>Enter three numbers: -4.5
+  3.9
+  5.6
+  5.60 is the largest number.</pre>
+</div>
+		<div class="circle-btn">
+			<a href="c25.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="c27.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

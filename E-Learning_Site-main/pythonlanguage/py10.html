@@ -1,0 +1,101 @@
+<html>
+	<head>
+		<title> Codopedia Python (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">
+				Break and Continue</p>
+			<div id="content_text">
+				<p>In Python, the break and continue statements are used within loops to control the flow of the loop.</p>
+
+<span class="sub_point">1. break Statement:</span> <br>
+<p>
+	The break statement is used to exit a loop prematurely. When a break statement is encountered inside a loop, the loop is immediately terminated, and program control is transferred to the code after the loop.
+</p>
+<span class="sub_point">Usage:</span> <br>
+<p>
+	<pre>for variable in sequence:
+		if condition:
+			break  # Exit the loop
+		# Code inside the loop
+	# Code after the loop
+	</pre>
+</p>
+<span class="sub_point">Example:</span> <br>
+<p>
+	<pre>numbers = [1, 2, 3, 4, 5]
+
+		for num in numbers:
+			if num == 4:
+				print("Found 4")
+				break
+			print(num)
+		</pre>
+		<p>In this example, the loop will terminate as soon as it finds the number 4, and the code after the loop will be executed.</p>
+</p>
+<span class="sub_point">2. continue Statement: </span> <br>
+<p>The continue statement is used to skip the current iteration of a loop and move to the next iteration. When a continue statement is encountered inside a loop, the remaining code within the current iteration is skipped, and the loop continues with the next item in the sequence.</p>
+<span class="sub_point">Usage:</span> <br>
+<p>
+	<pre>for variable in sequence:
+		if condition:
+			continue  # Skip the current iteration
+		# Code inside the loop
+	# Code after the loop
+	</pre>
+</p>
+<span class="sub_point">Example:</span> <br>
+<p>
+	<pre>numbers = [1, 2, 3, 4, 5]
+
+		for num in numbers:
+			if num % 2 == 0:
+				continue  # Skip even numbers
+			print(f"Odd number: {num}")
+		</pre>
+</p>
+
+<p>In this example, the continue statement skips even numbers, and only odd numbers are printed.</p>
+<p>Both the break and continue statements are useful for controlling the flow of loops and making your code more efficient and flexible. They are commonly used in various programming scenarios to handle specific conditions or requirements within a loop.</p>
+</div>
+		<div class="circle-btn">
+			<a href="py9.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="py11.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

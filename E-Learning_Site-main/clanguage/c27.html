@@ -1,0 +1,81 @@
+
+<html>
+	<head>
+		<title>Codopedia.com:Leap Year  </title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+<div id="navbarContainer"></div>
+
+		<span class="mid">
+
+		<div id="sidebarContainer"></div>
+		<div class="content">
+			<p id="content_heading">C Program to Check Leap Year </p>
+			<div id="content_text">
+
+<span class="sub_point">Program to Check Leap Year</span> <br>
+<pre>#include <stdio.h>
+  int main() {
+      int year;
+      printf("Enter a year: ");
+      scanf("%d", &year);
+      if (year % 4 == 0) {
+          if (year % 100 == 0) {
+              // the year is a leap year if it is divisible by 400.
+              if (year % 400 == 0)
+                  printf("%d is a leap year.", year);
+              else
+                  printf("%d is not a leap year.", year);
+          } else
+              printf("%d is a leap year.", year);
+      } else
+          printf("%d is not a leap year.", year);
+      return 0;
+  }
+  </pre>
+<span class="sub_point"> Output 1</span> <br>
+<pre>Enter a year: 1900
+  1900 is not a leap year.</pre>
+<span class="sub_point"> point </span> <br>
+<p>are used to hold numbers, strings and complex data for manipulation. You will learn in detail about variables in C Variable Types.
+</p>
+
+<span class="sub_point"> Output 2</span> <br>
+<pre>Enter a year: 2012
+  2012 is a leap year.</pre>
+
+</p>
+</div>
+		<div class="circle-btn">
+			<a href="c26.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="c28.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

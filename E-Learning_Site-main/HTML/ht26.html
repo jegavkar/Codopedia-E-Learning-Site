@@ -1,0 +1,151 @@
+<html>
+	<head>
+		<title> Codopedia HTML (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">HTML Computer Code</p>
+			<div id="content_text"> <br>
+                <p>HTML contains several elements for defining user input and computer code. <br>
+                    Example <br><br>
+                    <pre>< code>
+                    x = 5;
+                    y = 6;
+                    z = x + y;
+                    < /code>
+                </pre>
+
+
+                     <br><br>
+                   
+                
+                  
+                </p> 
+				
+
+<span class="sub_point">1. HTML < kbd> For Keyboard Input:</span> <br>
+<p>
+	The HTML < kbd> element is used to define keyboard input. The content inside is displayed in the browser's default monospace font. <br><br>
+
+    Example <br><br>
+Define some text as keyboard input in a document: <br>
+<pre>
+< p>Save the document by pressing < kbd>Ctrl + S< /kbd>< /p> </pre>
+
+Result: <br>
+
+<pre>Save the document by pressing Ctrl + S</pre>
+        
+
+
+</p>
+<span class="sub_point">2. HTML < samp> For Program Output : </span> <br>
+<p>
+    The HTML < samp> element is used to define sample output from a computer program. The content <br> inside is displayed in the browser's default monospace font. <br>
+
+        Example <br><br>
+        Define some text as sample output from a computer program in a document: <br><br>
+
+       <pre>< p>Message from my computer:< /p> 
+< p>< samp>File not found.< br>Press F1 to continue< /samp>< /p>
+
+</pre> 
+
+Result: <br><br>
+<pre>
+
+    Message from my computer:
+    File not found.
+    Press F1 to continue</pre>
+
+
+
+
+</p> 
+
+
+
+
+<span class="sub_point">3. HTML < code> For Computer Code:</span> 
+<p>The HTML < code> element  is used to define a piece of computer code. The content inside is <br>displayed in the browser's default monospace font. <br>
+
+    Example <br><br>
+    Define some text as computer code in a document:                         <br>
+ 
+	 
+
+	  <pre>
+		< code>
+            x = 5;
+            y = 6;
+            z = x + y;
+            < /code>
+          </pre>  <br>
+
+          Result: <br><br>
+            
+          <pre>x = 5; y = 6; z = x + y;</pre>
+
+
+<br>
+
+</p>
+<span class="sub_point">4. Chapter Summary</span> <br> <br>
+<br>
+The < kbd> element defines keyboard input <br>
+<ul>
+    <li>The < samp> element defines sample output from a computer program                         </li>
+    <li>The < code> element defines a piece of computer code </li>
+    <li>The < var> element defines a variable in programming or in a mathematical expression </li>
+    <li>The < pre> element defines preformatted text<br> </li>
+</ul>
+
+</p>
+
+        
+   
+        
+  
+
+           
+</div>
+		<div class="circle-btn">
+			<a href="ht25.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="ht27.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

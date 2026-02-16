@@ -1,0 +1,114 @@
+
+<html>
+	<head>
+		<title> Codopedia.com: C - Arrays</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+<div id="navbarContainer"></div>
+
+		<span class="mid">
+
+		<div id="sidebarContainer"></div>
+		<div class="content">
+			<p id="content_heading">C - Arrays</p>
+			<div id="content_text">
+				  <p>Arrays a kind of data structure that can store a fixed-size sequential collection of elements of the same type. An array is used to store a collection of data, but it is often more useful to think of an array as a collection of variables of the same type. </p>
+          <p>Instead of declaring individual variables, such as number0, number1, ..., and number99, you declare one array variable such as numbers and use numbers[0], numbers[1], and ..., numbers[99] to represent individual variables. A specific element in an array is accessed by an index.</p>
+          <p>All arrays consist of contiguous memory locations. The lowest address corresponds to the first element and the highest address to the last element.
+
+          </p>
+
+<span class="sub_point">Declaring Arrays</span> <br>
+<p>To declare an array in C, a programmer specifies the type of the elements and the number of elements required by an array as follows −
+</p>
+<pre>type arrayName [ arraySize ];</pre>
+<p>This is called a single-dimensional array. The arraySize must be an integer constant greater than zero and type can be any valid C data type. For example, to declare a 10-element array called balance of type double, use this statement −</p>
+<pre>double balance[10];</pre>
+<p>Here balance is a variable array which is sufficient to hold up to 10 double numbers.
+</p>
+<span class="sub_point">Initializing Arrays</span> <br><p>
+  You can initialize an array in C either one by one or using a single statement as follows −.</p>
+  <pre>double balance[5] = {1000.0, 2.0, 3.4, 7.0, 50.0};</pre>
+<p>If you omit the size of the array, an array just big enough to hold the initialization is created. Therefore, if you write −
+</p>
+<pre>double balance[] = {1000.0, 2.0, 3.4, 7.0, 50.0};
+</pre>
+<p>You will create exactly the same array as you did in the previous example. Following is an example to assign a single element of the array −
+</p>
+<pre>balance[4] = 50.0;
+</pre>
+<p>The above statement assigns the 5th element in the array with a value of 50.0. All arrays have 0 as the index of their first element which is also called the base index and the last index of an array will be total size of the array minus 1. Shown below is the pictorial representation of the array we discussed above −
+
+</p>
+<span class="sub_point">Accessing Array Elements</span> <br>
+<p>An element is accessed by indexing the array name. This is done by placing the index of the element within square brackets after the name of the array. For example −
+</p>
+<pre>double salary = balance[9];
+</pre>
+<p>The above statement will take the 10th element from the array and assign the value to salary variable. The following example Shows how to use all the three above mentioned concepts viz. declaration, assignment, and accessing arrays −</p>
+<pre>
+  #include <stdio.h>
+   
+  int main () {
+  
+     int n[ 10 ]; /* n is an array of 10 integers */
+     int i,j;
+   
+     /* initialize elements of array n to 0 */         
+     for ( i = 0; i < 10; i++ ) {
+        n[ i ] = i + 100; /* set element at location i to i + 100 */
+     }
+     
+     /* output each array element's value */
+     for (j = 0; j < 10; j++ ) {
+        printf("Element[%d] = %d\n", j, n[j] );
+     }
+   
+     return 0;
+  }</pre>
+  <p>When the above code is compiled and executed, it produces the following result −</p>
+  <pre>Element[0] = 100
+    Element[1] = 101
+    Element[2] = 102
+    Element[3] = 103
+    Element[4] = 104
+    Element[5] = 105
+    Element[6] = 106
+    Element[7] = 107
+    Element[8] = 108
+    Element[9] = 109</pre>
+
+<span class="sub_point"> point</span> <br>
+<p>Comments: are used to give additional useful information inside a C Program. All the comments will be put inside /*...*/ as given in the example above. A comment can span through multiple lines.</p>
+
+</p>
+</div>
+		<div class="circle-btn">
+			<a href="c15.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="c17.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+		<div id="footerContainer"></div>
+		<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+		<script>
+			$(document).ready(function () {
+				// Load sidebar content dynamically
+				$('#sidebarContainer').load('sidebar.html');
+				$('#footerContainer').load('../footer.html');
+				$('#navbarContainer').load('../navbar.html');
+				// Your existing JavaScript for handling sidebar interactions goes here
+	
+				// Redirect to link on click
+				$('nav a').on('click', function () {
+					var link = $(this).attr('href');
+					$('iframe').attr('src', link);
+				});
+			});
+		</script>
+	</body>
+</html>

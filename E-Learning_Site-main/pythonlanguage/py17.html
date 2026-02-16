@@ -1,0 +1,63 @@
+<html>
+	<head>
+		<title> Codopedia Python (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">Working with Strings</p>
+			<div id="content_text">
+				<p>
+					Working with strings in Python involves manipulating and processing text data. Here's a description of some common string operations:</p>
+<li><b>String Creation: </b> Strings can be created using single quotes (' '), double quotes (" "), or triple quotes (''' ' ''' or """ """). For example, name = "Alice".</li>
+<li><b>String Concatenation:</b> You can combine two or more strings using the + operator. For example, "Hello, " + "world!" results in the string "Hello, world!".</li>
+<li><b>String Indexing: </b>Strings are sequences of characters, and you can access individual characters by their index. Indexing starts from 0, and you can also use negative indices to count from the end of the string.</li>
+<li><b>String Slicing:</b> You can extract a substring from a string using slicing. For example, "Hello"[1:3] returns "el".</li>
+<li><b>String Length: </b> The len() function can be used to find the length (number of characters) of a string.</li>
+<li><b>String Methods:</b>Python provides a wide range of string methods for tasks like converting to uppercase or lowercase, splitting, stripping whitespace, finding substrings, and replacing text.</li>
+<li><b>String Formatting: </b>You can format strings using methods like f-strings, the .format() method, or the % operator. For example, name = "Alice"; f"Hello, {name}" produces "Hello, Alice".</li>
+<li><b>String Escape Characters: </b>Escape characters like \n (newline) and \t (tab) allow you to include special characters in strings.</li>
+<li><b>String Operations:</b>Python supports string operations like checking for substring presence using the in operator and checking for string equality.</li>
+<li><b>String Conversion:</b>You can convert other data types to strings using functions like str(). For example, str(42) converts the integer 42 to the string "42".</li>
+<li><b>String Interpolation:</b> Python supports various ways to interpolate variables or expressions into strings, making it easy to construct dynamic messages.</li>
+<p>Working with strings is essential in many programming tasks, from text processing and data manipulation to user interfaces and file handling. Python provides a rich set of tools for working with strings effectively.</p>
+</div>
+		<div class="circle-btn">
+			<a href="py16.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="py18.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

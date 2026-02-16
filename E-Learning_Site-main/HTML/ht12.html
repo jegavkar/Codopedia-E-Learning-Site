@@ -1,0 +1,189 @@
+<html>
+	<head>
+		<title> Codopedia HTML (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">HTML Input Types </p>
+			<div id="content_text"> <br>
+                <p>TThis chapter describes the different types for the HTML < input> element. <br>
+
+                    
+                </p> 
+				
+
+<span class="sub_point">1. Input Types :</span> <br>
+<p>
+    Here are the different input types you can use in HTML: <br><br>
+    <pre>
+
+        < input type="button">
+        < input type="checkbox">
+        < input type="color">
+        < input type="date">
+        < input type="datetime-local">
+        < input type="email">
+        < input type="file">
+        < input type="hidden">
+        < input type="image">
+        < input type="month">
+        < input type="number">
+        < input type="password">
+        < input type="radio">
+        < input type="range">
+        < input type="reset">
+        < input type="search">
+        < input type="submit">
+        < input type="tel">
+        < input type="text">
+        < input type="time">
+        < input type="url">
+        < input type="week"> </pre> <br>
+  
+
+
+        
+
+
+</p>
+<span class="sub_point">2. Input Type Text: </span> <br>
+<p>< input type="text"> defines a single-line text input field: <br>
+    
+    Example<br><br>
+
+   <pre>< form> <br>
+    < label for="fname">First name:< /label>< br>      <br>
+    < input type="text" id="fname" name="fname">< br> <br>
+    < label for="lname">Last name:< /label>< br> <br>
+    < input type="text" id="lname" name="lname"> <br>
+  < /form></pre><br>
+
+
+</p> 
+
+
+
+
+<span class="sub_point">3. Input Type Password:</span> 
+<p>< input type="password"> defines a password field:<br>
+
+    <pre>< form>
+        < label for="username">Username:< /label>< br>               <br>
+        < input type="text" id="username" name="username">< br> <br>
+        < label for="pwd">Password:< /label>< br> <br>
+        < input type="password" id="pwd" name="pwd"> <br>
+      < /form></pre> <br>
+
+
+    
+    
+    
+    
+    
+</p>
+<span class="sub_point">4. Input Type Submit</span> <br>
+<p><br>< input type="submit"> defines a button for submitting form data to a form-handler.   <br>
+ <br>
+    The form-handler is typically a server page with a script for processing input data. <br>
+     <br>
+    The form-handler is specified in the form's action attribute: <br>
+
+    <br>
+    
+    Example <br><br>
+    
+
+    <pre>
+        < form action="/action_page.php">                                     <br>                             
+          < label for="fname">First name:< /label>< br> <br>
+          < input type="text" id="fname" name="fname" value="John">< br> <br>
+          < label for="lname">Last name:< /label>< br> <br>
+          < input type="text" id="lname" name="lname" value="Doe">< br>< br> <br>
+          < input type="submit" value="Submit"> <br>
+        < /form></pre> <br>
+
+    
+
+</p>
+
+        
+   
+        <span class="sub_point">5. Input Type Reset:</span> <br>
+        <p>< input type="reset"> defines a reset button that will reset all form values to their default values: <br>
+
+            Example <br><br>
+            
+           
+            
+            
+        <pre>< form action="/action_page.php">                                     <br>
+            < label for="fname">First name:< /label>< br>  <br>
+            < input type="text" id="fname" name="fname" value="John">< br>  <br>
+            < label for="lname">Last name:< /label>< br>  <br>
+            < input type="text" id="lname" name="lname" value="Doe">< br>< br>  <br>
+            < input type="submit" value="Submit">  <br>
+            < input type="reset" value="Reset">  <br>
+          < /form></pre></p> <br>
+
+          <br>
+
+          <span class="sub_point">6. Input Type Radio:</span> <br>
+          <p>< input type="radio"> defines a radio button. <br>
+
+            Radio buttons let a user select ONLY ONE of a limited number of choices: <br>
+            
+            Example <br> <br>
+
+            <pre>< p>Choose your favorite Web language:< /p>                                        <br>
+   <br>
+                < form>   <br>
+                  < input type="radio" id="html" name="fav_language" value="HTML">   <br>
+                  < label for="html">HTML< /label>< br>   <br>
+                  < input type="radio" id="css" name="fav_language" value="CSS">   <br>
+                  < label for="css">CSS< /label>< br>   <br>
+                  < input type="radio" id="javascript" name="fav_language" value="JavaScript">   <br>
+                  < label for="javascript">JavaScript< /label>   <br>
+                < /form></pre>
+  
+
+           
+</div>
+		<div class="circle-btn">
+			<a href="ht11.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="ht13.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

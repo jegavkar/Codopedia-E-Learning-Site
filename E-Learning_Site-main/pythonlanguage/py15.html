@@ -1,0 +1,63 @@
+<html>
+	<head>
+		<title> Codopedia Python (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">Tuples</p>
+			<div id="content_text">
+
+<span class="sub_point">Tuples in Python:</span> <br>
+<p>
+
+</p>
+<li>Tuples are ordered collections of elements.</li>
+<li>They are defined using parentheses ().</li>
+<li>Tuples are immutable, meaning their elements cannot be changed after creation.</li>
+<li>Elements in a tuple are accessed by indexing.</li>
+<li>Tuples can be used for data that should not be modified.</li>
+<li>Common use cases include representing coordinates, dates, and database records.</li>
+<li>Tuples can be packed and unpacked for convenient variable assignment.</li>
+<li>They are often used as keys in dictionaries due to their immutability.</li>
+
+</div>
+		<div class="circle-btn">
+			<a href="py14.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="py16.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

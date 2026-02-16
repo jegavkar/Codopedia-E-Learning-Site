@@ -1,0 +1,148 @@
+<html>
+	<head>
+		<title> Codopedia HTML (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">HTML Plug-ins </p>
+			<div id="content_text"> <br>
+                <p>Plug-ins are computer programs that extend the standard functionality of the browser.
+
+
+                     <br><br>
+                   
+                
+                  
+                </p> 
+				
+
+<span class="sub_point">1. Plug-ins :</span> <br>
+<p>
+    Plug-ins were designed to be used for many different purposes:<br><br>
+
+       
+   <br>
+   <ul>
+   <li> To run Java applets.   </li>
+   <li> To run Microsoft ActiveX controls.   </li>
+   <li> To display Flash movies.   </li>
+   <li> To display maps.   </li>
+   <li> To scan for viruses.   </li>
+   <li> To verify a bank id.   </li>
+   </ul>
+  
+
+        
+
+
+</p>
+<span class="sub_point">2. The < object> Element: </span> <br>
+<p>
+    
+    The controls attribute adds audio controls, like play, pause, and volume.                     <br>
+<br>
+The < object> element is supported by all browsers.                                            <br>
+ <br>
+    The < object> element defines an embedded object within an HTML document. <br>
+     <br>
+    It was designed to embed plug-ins (like Java applets, PDF readers, and Flash Players) in web <br>pages, but can also be used to include HTML in HTML: <br><br>
+
+
+
+    Example <br><br>
+
+    <pre>< object width="100%" height="500px" data="snippet.html"></object>
+    </pre> <br>
+
+    <br>
+    Example <br><br>
+<pre>< object data="audi.jpeg">< /object> </pre>
+
+
+
+</p> 
+
+
+
+
+<span class="sub_point">3. The < embed> Element:</span> 
+<p>The < embed> element is supported in all major browsers.                                     <br>
+ <br>
+    The < embed> element also defines an embedded object within an HTML document. <br>
+     <br>
+    Web browsers have supported the < embed> element for a long time. However, it has not been a <br>part of the HTML specification before HTML5. <br>
+    
+   
+	  Example <br><br>
+
+	  <pre>
+        < embed src="audi.jpeg"></pre>  <br>
+
+
+
+</p>
+<span class="sub_point">4. HTML Audio - Methods, Properties, and Events</span> <br> <br>
+<br>
+The HTML DOM defines methods, properties, and events for the < audio> element.                  <br>
+  <br>
+	This allows you to load, play, and pause audios, as well as set duration and volume.  <br>
+	  <br>
+	There are also DOM events that can notify you when an audio begins to play, is paused, etc. <br> <br>
+
+
+    The < embed> element can also be used to include HTML in HTML: <br>
+
+        Example <br><br>
+        <pre>< embed width="100%" height="500px" src="snippet.html"> </pre> <br>
+
+    
+
+</p>
+
+        
+   
+        
+  
+
+           
+</div>
+		<div class="circle-btn">
+			<a href="ht18.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="ht20.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

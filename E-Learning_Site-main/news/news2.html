@@ -1,0 +1,89 @@
+<html>
+	<head>
+		<title> Codopedia Python (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+		<link rel="stylesheet" href="../css/news.css">
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 0;
+                background-color: #f2f2f2;
+            }
+           
+        </style>
+	</head>
+	<body id="body">
+		
+
+		<div class="menubar">
+			<div id="mheading">
+		<h1>Codo<span>pedia</span>.com</h1>
+	</div>
+	<a href="..\contact.html">Contact</a>
+
+	<a href="..\m5.html">About</a>
+
+	<a href="..\m4.html">News</a>
+
+	<a href="..\m3.html">Plus Members</a>
+
+	<a  href="..\m2.html" class="active">TECH NEWS</a>
+
+	<a href="..\index.html" >Home</a>
+</div>
+
+		<span class="mid">
+
+		<div class="newsfeed">
+            <main>
+                <article class="news-article">
+                    <h1 class="news-title">News not available at this time</h1>
+                    <p class="news-author">Author: Codopedia</p>
+                    <p class="news-date">Published: October 30, 2023</p>
+                    <p class=".news-article-content">
+                        <img class="news-image" src="../css/logo/codopedia.png" alt="Image Description">
+                        
+                            <div class="news-airticle-circle-btn">
+                                <a href="news2.html" class="news-airticle-circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+                                <a href="news2.html" class="news-airticle-circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+                            </div>	
+                    </article>
+
+            </main>
+		</div>
+		<div class="news-right-content">
+			
+
+				<div class="side-news-article">
+					<h4 class="side-news-title" >Advertizement</h4>
+				</div>
+
+
+		</div>
+		</span>
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+		
+	</body>
+</html>

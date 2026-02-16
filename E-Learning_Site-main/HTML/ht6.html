@@ -1,0 +1,183 @@
+<html>
+	<head>
+		<title> Codopedia HTML (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">HTML Block and Inline Elements </p>
+			<div id="content_text"> <br>
+                <p>Every HTML element has a default display value, depending on what type of element it is. <br>
+
+                    There are two display values: block and inline.</p> 
+				
+
+<span class="sub_point">1. Block-level Elements:</span> <br>
+<p>
+    A block-level element always starts on a new line, and the browsers automatically add some space (a margin) before and after the element. <br>
+
+A block-level element always takes up the full width available (stretches out to the left and right as far as it can). <br>
+
+Two commonly used block elements are: < p> and < div>.
+
+The < p> element defines a paragraph in an HTML document.
+
+The < div> element defines a division or a section in an HTML document. <br>
+
+    <pre>The < p> element is a block-level element.</pre> <br>
+    <pre>The < div> element is a block-level element.</pre>
+
+   <h3> Here are the block-level elements in HTML: </h3>
+
+<pre>< address> &nbsp
+    < article>&nbsp
+    < aside>&nbsp
+    < blockquote>&nbsp
+    < canvas>&nbsp
+    < dd>&nbsp
+    < div>&nbsp
+    < dl>&nbsp
+    < dt>&nbsp
+    < fieldset>&nbsp
+    < figcaption>&nbsp
+    < figure>&nbsp
+    < footer>&nbsp
+    < form>&nbsp
+    < h1>-< h6>&nbsp
+    < header>&nbsp
+    < hr>&nbsp
+    < li>&nbsp
+    < main>&nbsp
+    < nav>&nbsp
+    < noscript>&nbsp
+    < ol>&nbsp
+    < p>&nbsp
+    < pre>&nbsp
+    < section>&nbsp
+    < table>&nbsp
+    < tfoot>&nbsp
+    < ul>&nbsp
+    < video>
+</pre>
+</p>
+<span class="sub_point">2. Inline Elements: </span> <br>
+<p>An inline element does not start on a new line. <br>
+ 
+    An inline element only takes up as much width as necessary. <br>
+    
+    This is a < span> element inside a paragraph.<br>
+
+    Here are the inline elements in HTML: <br>
+    
+   <pre>< a>&nbsp; 
+    < abbr>&nbsp;
+    < acronym>&nbsp;
+    < b>&nbsp;
+    < bdo>&nbsp;
+    < big>&nbsp;
+    < br>&nbsp;
+    < button>&nbsp;
+    < cite>&nbsp;
+    < code>&nbsp;
+    < dfn>&nbsp;
+    < em>&nbsp;
+    < i>&nbsp;
+    < img>&nbsp;
+    < input>&nbsp;
+    < kbd>&nbsp;
+    < label>&nbsp;
+    < map>&nbsp;
+    < object>&nbsp;
+    < output>&nbsp;
+    < q>&nbsp;
+    < samp>&nbsp;
+    < script> &nbsp;
+     < select>&nbsp;
+     < small> &nbsp;
+      < span>&nbsp
+       < strong>&nbsp
+        < sub> &nbsp
+         < sup> &nbsp
+          < textarea></pre>
+  
+
+</p>
+
+
+<span class="sub_point">3. The < div> Element:</span> 
+<p>The < div> element is often used as a container for other HTML elements. <br>
+
+    The < div> element has no required attributes, but style, class and id are common. <br>
+    
+    When used together with CSS, the < div> element can be used to style blocks of content: <br>
+
+    Example <br>
+<pre>< div style="background-color:black;color:white;padding:20px;">
+    < h2>London< /h2>
+    < p>London is the capital city of England. It is the most populous city in the United Kingdom, with a metropolitan area of over 13 million inhabitants.< /p>
+  < /div></pre><br> <br>
+
+
+    
+</p>
+<span class="sub_point">4. The < span> Element:</span> <br>
+<p><br>The < span> element is an inline container used to mark up a part of a text, or a part of a document. <br>
+
+    The < span> element has no required attributes, but style, class and id are common. <br>
+    
+    When used together with CSS, the < span> element can be used to style parts of the text: <br>
+    Example <br>
+    <pre>< p>My mother has < span style="color:blue;font-weight:bold;">blue< /span> eyes and my father has < span style="color:darkolivegreen;<br>
+        font-weight:bold;">dark green< /span> eyes.< /p> </pre><br><br>
+
+        
+   
+        <span class="sub_point">5. Chapter Summary:</span> <br>
+        <p>There are two display values: block and inline <br>
+            A block-level element always starts on a new line and takes up the full width available <br>
+            An inline element does not start on a new line and it only takes up as much width as necessary <br>
+            The < div> element is a block-level and is often used as a container for other HTML elements <br>
+            The < span> element is an inline container used to mark up a part of a text, or a part of a document</p>
+
+        
+
+
+</div>
+		<div class="circle-btn">
+			<a href="ht5.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="ht7.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

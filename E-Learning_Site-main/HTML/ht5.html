@@ -1,0 +1,141 @@
+<html>
+	<head>
+		<title> Codopedia HTML (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">Introduction to Hyperlinks </p>
+			<div id="content_text"> <br>
+                <p>In this introductory lesson, students will be introduced to the concept of hyperlinks, which are the foundation of web navigation.</p>
+				
+
+<span class="sub_point">1. HTML Links - Hyperlinks:</span> <br>
+<p>
+    HTML links are hyperlinks. <br>
+    
+    You can click on a link and jump to another document. <br>
+    
+    When you move the mouse over a link, the mouse arrow will turn into a little hand. <br><br>
+
+   <b>Note:</b> A link does not have to be text. A link can be an image or any other HTML element.<br>
+</p>
+<span class="sub_point">2. HTML Links - Syntax: </span> <br>
+<p>The HTML < a> tag defines a hyperlink. It has the following syntax:<br>
+   <pre>< a href="url">link text< /a></pre> 
+   The most important attribute of the < a> element is the href attribute, which indicates the link's destination. <br>
+
+    The link text is the part that will be visible to the reader. <br>
+    
+    Clicking on the link text, will send the reader to the specified URL address. <br>
+    Example <br>
+This example shows how to create a link to Google.com:
+
+<pre>< a href="https://www.Google.com/">Visit Google.com!< /a></pre>
+By default, links will appear as follows in all browsers:
+
+An unvisited link is underlined and blue <br>
+A visited link is underlined and purple <br>
+An active link is underlined and red <br>
+<b>Tip: </b> Links can of course be styled with CSS, to get another look!<br><br>
+
+</p>
+
+
+<span class="sub_point">3. HTML Links - The target Attribute</span> <br>
+<p>By default, the linked page will be displayed in the current browser window. To change this, you must specify another target for the link. <br> 
+ 
+    The target attribute specifies where to open the linked document. <br>
+
+    The target attribute can have one of the following values: <br>
+    
+    _self - Default. Opens the document in the same window/tab as it was clicked <br>
+    _blank - Opens the document in a new window or tab <br>
+    _parent - Opens the document in the parent frame <br>
+    _top - Opens the document in the full body of the window <br>
+    Example <br>
+Use target="_blank" to open the linked document in a new browser window or tab: <br>
+<pre>< a href="https://www.w3schools.com/" target="_blank">Visit W3Schools!< /a></pre><br> <br>
+
+
+    
+</p>
+<span class="sub_point">4. Absolute URLs vs. Relative URLs:</span> <br>
+<p><br>Both examples above are using an absolute URL (a full web address) in the href attribute. <br>
+
+    A local link (a link to a page within the same website) is specified with a relative URL (without the "https://www" part):
+    Example <br>
+    <pre>< h2>Absolute URLs< /h2>
+        < p>< a href="https://www.w3.org/">W3C< /a>< /p>
+        < p>< a href="https://www.google.com/">Google< /a>< /p>
+        
+        < h2>Relative URLs< /h2>
+        < p>< a href="html_images.asp">HTML Images< /a>< /p>
+        < p> < a href="/css/default.asp">CSS Tutorial< /a>< /p></pre><br><br>
+
+        
+   
+        <span class="sub_point">5. Button as a Link:</span> <br>
+        <p>To use an HTML button as a link, you have to add some JavaScript code. <br>
+
+JavaScript allows you to specify what happens at certain events, such as a click of a button: <br>
+
+Example <br>
+<pre>< button onclick="document.location='default.asp'">HTML Tutorial< /button></pre>
+
+<b>Chapter Summary:</b><br><br>
+Use the < a> element to define a link. <br>
+Use the href attribute to define the link address. <br>
+Use the target attribute to define where to open the linked document. <br>
+Use the < img> element (inside < a>) to use an image as a link. <br>
+Use the mailto: scheme inside the href attribute to create a link that opens the user's email program. <br> <br>
+
+<span class="sub_point">6. HTML Links - Different Colors:</span> <br> 
+<h3>HTML Link Colors</h3> 
+By default, a link will appear like this (in all browsers): <br> <br>
+
+An unvisited link is underlined and blue <br>
+A visited link is underlined and purple <br>
+An active link is underlined and red <br>
+
+<h3>HTML Link Tags </h3>
+< a>	Defines a hyperlink <br>
+</div>
+		<div class="circle-btn">
+			<a href="ht4.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="ht6.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

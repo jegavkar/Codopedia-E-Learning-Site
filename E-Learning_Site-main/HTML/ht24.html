@@ -1,0 +1,138 @@
+<html>
+	<head>
+		<title> Codopedia HTML (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">HTML Character Sets</p>
+			<div id="content_text"> <br>
+                <p>To display an HTML page correctly, a web browser must know which character set to use.
+
+
+                     <br><br>
+                   
+                
+                  
+                </p> 
+				
+
+<span class="sub_point">1. The HTML charset Attribute :</span> <br>
+<p>
+    The character set is specified in the < meta> tag: <br>
+
+    Example <br> <br>
+
+    <pre>< meta charset="UTF-8"></pre>
+
+    The HTML5 specification encourages web developers to use the UTF-8 character set. <br>
+
+UTF-8 covers almost all of the characters and symbols in the world! <br>
+        
+
+
+</p>
+<span class="sub_point">2. The ASCII Character Set : </span> <br>
+<p>
+    ASCII was the first character encoding standard for the web. It defined 128 different <br>characters that could be used on the internet: <br><br>
+<ul>
+   <li> English letters (A-Z)                             </li>
+   <li> Numbers (0-9)  </li>
+   <li> Special characters like ! $ + - ( ) @ < >.  </li>
+
+</ul>
+                           
+<h3>The ANSI Character Set</h3>
+<br>
+ANSI (Windows-1252) was the original Windows character set: <br><br>
+<ul>
+<li>Identical to ASCII for the first 127 characters                    </li>
+<li>Special characters from 128 to 159 </li>
+<li>Identical to UTF-8 from 160 to 255 <br> </li>
+</ul>
+
+  <pre>< meta charset="Windows-1252"></pre>
+
+</p> 
+
+
+
+
+<span class="sub_point">3. The ISO-8859-1 Character Set:</span> 
+<p>ISO-8859-1 was the default character set for HTML 4. This character set supported 256 different <br> character codes. HTML 4 also supported UTF-8. <br><br>
+<ul>
+<li> Identical to ASCII for the first 127 characters      </li>
+<li> Does not use the characters from 128 to 159 </li>
+<li> Identical to ANSI and UTF-8 from 160 to 255 </li>
+</ul>
+
+
+HTML 4 Example <br><br>
+	  <pre>
+        < meta http-equiv="Content-Type" content="text/html;charset=ISO-8859-1"></pre>  <br>
+
+
+        HTML 5 Example <br><br>
+
+        <pre>< meta charset="ISO-8859-1"></pre>
+<br>
+
+</p>
+<span class="sub_point">4. The UTF-8 Character Set</span> <br> <br>
+<br>
+is identical to ASCII for the values from 0 to 127             <br>
+Does not use the characters from 128 to 159 <br>
+Identical to ANSI and 8859-1 from 160 to 255 <br>
+Continues from the value 256 to 10 000 characters <br><br>
+<pre>< meta charset="UTF-8"> </pre>
+
+    
+
+</p>
+
+        
+   
+        
+  
+
+           
+</div>
+		<div class="circle-btn">
+			<a href="ht23.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="ht25.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>

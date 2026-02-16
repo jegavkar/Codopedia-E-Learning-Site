@@ -1,0 +1,204 @@
+<html>
+	<head>
+		<title> Codopedia HTML (Introduction)</title>
+		<link rel="stylesheet" href="..\css\page.css">
+		<link rel="stylesheet" href="..\css/font/fontawesome/css/all.min.css">
+	</head>
+	<body id="body">
+		
+
+	<div id="navbarContainer"></div>
+
+		<span class="mid">
+		
+		<div id="sidebarContainer"></div>
+
+		<div class="content">
+			<p id="content_heading">HTML Unordered Lists </p>
+			<div id="content_text"> <br>
+                <p>The HTML < ul> tag defines an unordered (bulleted) list. <br><br>
+<h4>Unordered HTML List</h4>
+
+                   
+                    Example <br><br>
+
+                    <pre>
+                        Example
+                        < ul>
+                          < li>Coffee< /li>
+                          < li>Tea< /li>
+                          < li>Milk< /li>
+                        < /ul>
+                </pre>
+
+
+
+
+                  
+                </p> 
+				
+
+<span class="sub_point">1. Unordered HTML List - Choose List Item Marker :</span> <br>
+<p>
+    The CSS list-style-type property is used to define the style of the list item marker. It can have one of the following values: <br><br>
+
+       
+    <pre> <br>
+        Value	 &nbsp;&nbsp;&nbsp;-     Description
+         disc	 &nbsp;&nbsp;&nbsp;-     Sets the list item marker to a bullet (default)
+         circle	 &nbsp;&nbsp;&nbsp;-     Sets the list item marker to a circle
+         square	 &nbsp;&nbsp;&nbsp;-     Sets the list item marker to a square
+         none	 &nbsp;&nbsp;&nbsp;-     The list items will not be marked </pre> <br>
+  
+         <br>
+         Example - Disc <br><br>
+         <pre>< ul style="list-style-type:disc;">
+            < li>Coffee< /li>
+            < li>Tea< /li>
+            < li>Milk< /li>
+          < /ul></pre> <br><br>
+
+          Example - Circle <br><br>
+
+          <pre>< ul style="list-style-type:circle;">
+            < li>Coffee< /li>
+            < li>Tea< /li>
+            < li>Milk< /li>
+          </ ul></pre>
+
+
+        
+
+
+</p>
+<span class="sub_point">2. Lists can be nested (list inside list): </span> <br>
+<p>
+    
+    Example<br><br>
+
+   <pre>< ul>                <br>
+      < li>Coffee< /li><br>
+      < li>Tea<br>
+        < ul><br>
+          <br>
+          li>Black tea< /li><br>
+          <br>
+          li>Green tea< /li><br>
+        < /ul><br>
+      < /li><br>
+      < li>Milk< /li><br>
+    < /ul></pre><br> <br>
+
+
+</p> 
+
+
+
+
+<span class="sub_point">3. Horizontal List with CSS:</span> 
+<p>HTML lists can be styled in many different ways with CSS. <br>
+
+    One popular way is to style a list horizontally, to create a navigation menu: <br>
+    
+   
+
+    <pre>< !DOCTYPE html>
+        < html>
+        < head>
+        < style>
+        ul {
+          list-style-type: none;
+          margin: 0;
+          padding: 0;
+          overflow: hidden;
+          background-color: #333333;
+        }
+        
+        li {
+          float: left;
+        }
+        
+        li a {
+          display: block;
+          color: white;
+          text-align: center;
+          padding: 16px;
+          text-decoration: none;
+        }
+        
+        li a:hover {
+          background-color: #111111;
+        }
+        < /style>
+        < /head>
+        < body>
+        
+        < ul>
+          < li>< a href="#home">Home< /a>< /li>
+          < li>< a href="#news">News< /a>< /li>
+          < li>< a href="#contact">Contact< /a>< /li>
+          < li>< a href="#about">About< /a>< /li>
+        < /ul>
+        
+        < /body>
+        < /html></pre> <br> <br>
+
+
+    
+    
+    
+    
+    
+</p>
+<span class="sub_point">4. Chapter Summary</span> <br> <br>
+<br>
+    <ul>
+           <li>Use the HTML < ul> element to define an unordered list.                </li>
+           <li>Use the CSS list-style-type property to define the list item marker.</li>
+           <li>Use the HTML < li> element to define a list item.</li>
+           <li>Lists can be nested.</li>
+           <li>List items can contain other HTML elements.</li>
+           <li>Use the CSS property float:left to display a list horizontally.</li>
+    </ul>
+
+    
+
+</p>
+
+        
+   
+        
+  
+
+           
+</div>
+		<div class="circle-btn">
+			<a href="ht13.html" class="circle-left-btn"><i class="fas fa-chevron-circle-left"></i></a>
+			<a href="ht15.html" class="circle-right-btn"><i class="fas fa-chevron-circle-right"></i></a>
+		</div>		
+		</div>
+		</span>
+
+	<footer >
+
+		<div id="footerContainer"></div>
+
+	</footer>
+	<script src="https://code.jquery.com/jquery-3.4.1.js"></script>
+	<script>
+		$(document).ready(function () {
+			// Load sidebar content dynamically
+			$('#sidebarContainer').load('sidebar.html');
+			$('#footerContainer').load('../footer.html');
+			$('#navbarContainer').load('../navbar.html');
+			// Your existing JavaScript for handling sidebar interactions goes here
+
+			// Redirect to link on click
+			$('nav a').on('click', function () {
+				var link = $(this).attr('href');
+				$('iframe').attr('src', link);
+			});
+		});
+	</script>
+	</body>
+</html>
